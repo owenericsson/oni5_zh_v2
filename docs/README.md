@@ -6,6 +6,12 @@
 
 | 要回答的问题 | 从哪里开始 |
 |---|---|
+| 如何从无档新游戏复现首战、重谈、入队、交易、住宿和读档？ | [自然路线与判据](guides/m02-route.md) · [场景字段](../data/route.json) · [双机型证据](../reports/v0.2.0/M02-04.md) |
+| 如何确认单帧错字、错状态、超时都能报错？ | [故障复验与存档保护](guides/m02-timing.md#故障复验与存档保护) · [M02 验收报告](../reports/v0.2.0/acceptance.md) |
+| 原版何时出现和消失？错开输入后怎么比？ | [测量、预算与对齐](guides/m02-timing.md) · [事件表](../data/timing.json) · [实测结果](../reports/v0.2.0/M02-05.md) |
+| 如何由标题首字定位真实显存写入及来源游标？ | [来源链和同帧导出](reverse/title-trace.md) · [样本](../data/title-trace.json) · [双机型证据](../reports/v0.2.0/M02-03.md)（仅标题） |
+| 如何按键回放、核对断点和重现超时？ | [回放指南](guides/m02-replay.md) · [原版标题事件](../data/title-events.json) · [双机型实测](../reports/v0.2.0/M02-02.md) |
+| 如何复核原版 DMG/SGB 冷启动、输入时基和存档隔离？ | [M02 冷启动指南](guides/m02-cold-boot.md) · [配置](../data/cold-boot.json) · [标题通过及 SGB 限制](../reports/v0.2.0/M02-01.md) |
 | 如何独立复现 M01 基线？ | [v0.1.0 验收报告](../reports/v0.1.0/acceptance.md)（M01-06 同机干净目录复现通过） |
 | 每个任务交付了什么？ | [任务产物索引](../ARTIFACTS.md) · [D07 登记要求](../CLAUDE.md#d07--任务产物登记) |
 | 如何运行 M01 工具并复核原版构建？ | [环境与命令](guides/m01-build.md) · [M01-03 命令验收](../reports/v0.1.0/M01-03.md) · [M01-05 本地双构建通过](../reports/v0.1.0/M01-05.md) |

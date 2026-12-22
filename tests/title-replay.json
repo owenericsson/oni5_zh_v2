@@ -1,0 +1,7 @@
+{
+  "limit": 1350,
+  "timeout_test": 1286,
+  "keys": [[1201, 1206, "DOWN"], [1241, 1246, "UP"], [1281, 1286, "A"]],
+  "events": ["lower", "upper", "transition"],
+  "expected": {"dmg": [1202, 1248, 1292], "sgb": [1202, 1250, 1292]}
+}

@@ -1,0 +1,12 @@
+{
+  "scope": "Original title first menu glyph only, no keys, SameBoy 1.0.2; reports/v0.2.0/M02-03.md",
+  "rom_sha256": "870f83f781c103925f206f35b71cdda6a0493e5b4c70d70b49cade145c35f127",
+  "frame": 1200,
+  "xy": [64, 88],
+  "map": "9969", "tile": "e6", "pattern": "8e60",
+  "map_source_bank": 3, "map_source": "6830", "map_buffer": "c5e4",
+  "pattern_buffer": "c560", "copy_entry": "0521", "store": "0528",
+  "map_return": "6fa4", "pattern_return": "6f1c",
+  "dmg": {"pattern_frame": 286, "map_frame": 367, "origin": [0, 0], "rgbx": {"1": "aaaaaa00", "3": "00000000"}},
+  "sgb": {"pattern_frame": 457, "map_frame": 600, "origin": [48, 40], "rgbx": {"1": "debdff00", "3": "00000000"}}
+}

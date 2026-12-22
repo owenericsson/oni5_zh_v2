@@ -1,0 +1,19 @@
+{
+  "sameboy": "1.0.2",
+  "source_sha256": "2dadfcc71cb7a425bfde497087c85ec2999213e519e9ed5ee06f0d57fee38c51",
+  "release_sha256": "ead9fc5b6e5006eb75c826205a3f1f73812925d8b9947d1804bbb64e76a115ed",
+  "rom_sha256": "870f83f781c103925f206f35b71cdda6a0493e5b4c70d70b49cade145c35f127",
+  "frame": 1200,
+  "models": {
+    "dmg": {
+      "width": 160, "height": 144,
+      "boot_sha256": "6f64da4cecd7e54e2f928eb3e3ba7810a7a567d0d247cc71737d1771e073a916",
+      "rgbx_sha256": "fec5e8bb29190cfcfb251b1444797e6a7f9b9279ce235fd4f7a67384b23d3410"
+    },
+    "sgb": {
+      "width": 256, "height": 224,
+      "boot_sha256": "b60d493a7944ccf74c81f1e7b6bf38c2c7029e296648ea0e74cb22b10dd1fcb8",
+      "rgbx_sha256": "01f4e9070eeb42de90d076fd092266e4dcde37f0ac90e3ff0acfc05f893efbaa"
+    }
+  }
+}

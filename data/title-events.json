@@ -1,0 +1,14 @@
+{
+  "scope": "Original title, SameBoy 1.0.2 cold boot, full RGBX; reports/v0.2.0/M02-02.md",
+  "rom_sha256": "870f83f781c103925f206f35b71cdda6a0493e5b4c70d70b49cade145c35f127",
+  "dmg": {
+    "lower": "7fbf86a094d018d7bc38e377e55661d525634d3e8ce41215a749756109224b8f",
+    "upper": "fec5e8bb29190cfcfb251b1444797e6a7f9b9279ce235fd4f7a67384b23d3410",
+    "transition": "bfa810cccf4cee0fbe30067eacbd59b86a10e3c8e905238ad16036ee70e48134"
+  },
+  "sgb": {
+    "lower": "dc573ec81f176f042c7468e0b542b7c9e351d93fe995a22c173442a51b59e526",
+    "upper": "4aee5b3a4be66f39a7bc2558ad8718a963b8a6ac48e877e3c6e23401839817f4",
+    "transition": "930f51567e99847663e4d48052bd5b6f368928a9203dabb354a5d585dd9c8261"
+  }
+}

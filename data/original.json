@@ -1,0 +1,22 @@
+{
+  "path": "roms/original/oni5_original.gb",
+  "size_bytes": 262144,
+  "sha256": "870f83f781c103925f206f35b71cdda6a0493e5b4c70d70b49cade145c35f127",
+  "title": "ONI 5",
+  "cartridge_type": 3,
+  "controller": "MBC1+RAM+BATTERY",
+  "rom_size_code": 3,
+  "rom_bytes": 262144,
+  "ram_size_code": 2,
+  "ram_bytes": 8192,
+  "destination_code": 0,
+  "region": "Japan",
+  "revision": 0,
+  "dmg_compatible": true,
+  "cgb_flag": 0,
+  "sgb_flag": 3,
+  "old_licensee": 51,
+  "new_licensee": "D9",
+  "header_checksum": 241,
+  "global_checksum": 30362
+}

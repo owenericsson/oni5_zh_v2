@@ -1,0 +1,66 @@
+"""Single supported command entry point for M01 and later build tasks."""
+
+import argparse
+import hashlib
+from pathlib import Path
+
+from .build_rom import ROOT, build_baseline, build_rom
+from .rom_address import address_table, from_offset, selected_bank, to_offset
+from .rom_checksums import verify_rom
+
+
+def number(text: str) -> int:
+    return int(text, 0)
+
+
+def show_address(args: argparse.Namespace) -> None:
+    if args.table:
+        print(address_table())
+        return
+    if args.offset is not None:
+        offset = args.offset
+    elif args.selector is not None:
+        register, cpu = args.selector
+        offset = to_offset(selected_bank(register), cpu)
+    else:
+        offset = to_offset(*args.logical)
+    bank, cpu = from_offset(offset)
+    alias, alias_cpu = from_offset(offset, mirror=True)
+    print(f"offset=0x{offset:05X} canonical={bank:02X}:{cpu:04X} "
+          f"mirror={alias:02X}:{alias_cpu:04X}")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(prog="python -m scripts.oni5")
+    subparsers = parser.add_subparsers(dest="command", required=True)
+    verify = subparsers.add_parser("verify-rom", help="verify size and Game Boy checksums")
+    verify.add_argument("rom", type=Path)
+    baseline = subparsers.add_parser("baseline", help="rebuild the registered original without patches")
+    baseline.add_argument("build_id")
+    build = subparsers.add_parser("build", help="build a separate ROM from a guarded manifest")
+    build.add_argument("source_rom", type=Path); build.add_argument("manifest", type=Path); build.add_argument("output_rom", type=Path)
+    address = subparsers.add_parser("address", help="original 256 KiB MBC1 ROM only")
+    mode = address.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--offset", type=number)
+    mode.add_argument("--logical", nargs=2, type=number, metavar=("BANK", "CPU"))
+    mode.add_argument("--selector", nargs=2, type=number, metavar=("REG5", "ROMX_CPU"))
+    mode.add_argument("--table", action="store_true")
+    args = parser.parse_args()
+    try:
+        if args.command == "verify-rom":
+            data = args.rom.resolve(strict=True).read_bytes(); result = verify_rom(data)
+            if not result.passed: raise ValueError(f"ROM verification failed: {result}")
+            print(f"PASS {args.rom} ({len(data)} bytes) SHA-256 {hashlib.sha256(data).hexdigest()}")
+        elif args.command == "address":
+            show_address(args)
+        elif args.command == "baseline":
+            output, digest = build_baseline(args.build_id)
+            print(f"PASS unchanged {output.relative_to(ROOT)} SHA-256 {digest}")
+        else:
+            output, digest = build_rom(args.source_rom, args.manifest, args.output_rom)
+            print(f"PASS wrote {output} SHA-256 {digest}")
+    except (OSError, ValueError) as exc:
+        parser.error(str(exc))
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,23 @@
+# Local reference checkout; never part of the new build.
+/oni5-review/
+/roms/*
+!/roms/.gitkeep
+/local/
+/dist/
+*.gb
+*.gbc
+*.sav
+*.srm
+*.s[0-9]*
+*.state*
+*.rtc
+*.bps
+*.ips
+*.zip
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*

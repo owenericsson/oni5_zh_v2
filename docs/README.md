@@ -6,6 +6,7 @@
 
 | 要回答的问题 | 从哪里开始 |
 |---|---|
+| 如何独立复现 M01 基线？ | [v0.1.0 验收报告](../reports/v0.1.0/acceptance.md)（M01-06 同机干净目录复现通过） |
 | 每个任务交付了什么？ | [任务产物索引](../ARTIFACTS.md) · [D07 登记要求](../CLAUDE.md#d07--任务产物登记) |
 | 如何运行 M01 工具并复核原版构建？ | [环境与命令](guides/m01-build.md) · [M01-03 命令验收](../reports/v0.1.0/M01-03.md) · [M01-05 本地双构建通过](../reports/v0.1.0/M01-05.md) |
 | 原版偏移、Bank 和 CPU 地址如何互查？ | [M01-04 原版 ROM 地址与镜像](reverse/rom-addresses.md) · [地址表](../data/rom-addresses.csv)（静态已验证，运行时待追踪） |

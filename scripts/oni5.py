@@ -36,6 +36,8 @@ def main() -> None:
     subparsers.add_parser("cold-boot", help="check original DMG and SGB title frames offline")
     subparsers.add_parser('trace-title', help='trace the first title-menu glyph to ROM and VRAM')
     subparsers.add_parser('route', help='replay new game through inn, save and cold reload')
+    timing = subparsers.add_parser('timing', help='verify original scene timing and delayed reload alignment')
+    timing.add_argument('--fault-test', action='store_true', help='also verify three negative controls')
     replay = subparsers.add_parser('replay', help='verify replay or reproduce a saved stop')
     cases = replay.add_mutually_exclusive_group()
     cases.add_argument('--case', type=Path, help='input sequence and event breakpoints')
@@ -55,7 +57,10 @@ def main() -> None:
     mode.add_argument("--table", action="store_true")
     args = parser.parse_args()
     try:
-        if args.command == 'route':
+        if args.command == 'timing':
+            from .timing import verify_timing
+            verify_timing(args.fault_test)
+        elif args.command == 'route':
             from .route import verify_routes
             verify_routes()
         elif args.command == 'trace-title':

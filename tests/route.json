@@ -1,0 +1,53 @@
+{
+  "new": {
+    "title": "_1200",
+    "name": "DUA_300",
+    "story": "AA_300 _1200 _2500 _3000 A*80",
+    "fight": "A*20",
+    "reward": "A*15",
+    "village": "A*45 _300",
+    "near": "D",
+    "talk": "D_180",
+    "close": "A_180",
+    "again": "D_180",
+    "back": "A_180",
+    "menu1": "A_120 B_120 A_120",
+    "solo": "A_120",
+    "return1": "B_120",
+    "map1": "B_120",
+    "exit": "LLL DDDD DDDD RRDDDD D_160 D_240",
+    "join": "D_240 A_240",
+    "world": "A_240 A_240 A_240 A_400 _200",
+    "menu2": "A_120",
+    "pair": "A_120",
+    "return2": "B_120",
+    "map2": "B_120",
+    "shop": "R_300 ULLLU_250",
+    "stock": "UUUU_200 D_150 A_200",
+    "sell1": "A_200 A_180",
+    "sell2": "A_180 A_180 A_180",
+    "sell3": "A_180 A_180 A_180",
+    "choose": "A_180 B_240 U_120 A_240",
+    "buy": "A_240",
+    "outside": "A_240 A_240 B_200 B_300 B_300 DDDD_300 DD_300",
+    "field": "RRRDD_300",
+    "city": "URRUUUUU LL UU RR R_300 LLLL UU_300",
+    "inn": "ULLL U_300",
+    "price": "UUUU_300 UU_240",
+    "paid": "A_240",
+    "rest": "_900",
+    "start": "T_120",
+    "save": "A_150 A_200 A_240",
+    "done": "B_120 B_120"
+  },
+  "restart": {
+    "continue": "_1200",
+    "slot": "A_240",
+    "loaded": "A_240 _240"
+  },
+  "wait_before": {
+    "sgb": {
+      "field": 3
+    }
+  }
+}

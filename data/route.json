@@ -1,0 +1,29 @@
+{
+  "rom_sha256": "870f83f781c103925f206f35b71cdda6a0493e5b4c70d70b49cade145c35f127",
+  "scope": "SameBoy 1.0.2 DMG-B / SGB NTSC; tests/route.json only. CPU addresses, bytes in memory order. No general slot count or save layout inferred.",
+  "evidence": "reports/v0.2.0/M02-04.md",
+  "fields": {
+    "state": ["D000", 128], "leader": ["D006", 12], "partner": ["D013", 12],
+    "money": ["D03A", 2], "items": ["D03C", 6], "context": ["FFAA", 5]
+  },
+  "expected": {
+    "fight": {"money": 0}, "reward": {"money": 1},
+    "village": {"money": 1, "context": "0c270cd50c"},
+    "talk": {"context": "0c270c080f"}, "close": {"context": "0c270c090f"},
+    "again": {"context": "0c270c080f"}, "back": {"context": "0c270c090f"},
+    "solo": {"leader": "010232000e00500022005d00", "partner": "000000000000000000000000"},
+    "exit": {"context": "0c270c070d", "partner": "000000000000000000000000"},
+    "join": {"context": "0c270c2a0d", "partner": "020128001e00320034005d00"},
+    "pair": {"leader": "010232000e00500022005d00", "partner": "020128001e00320034005d00"},
+    "stock": {"money": 1, "items": "010101050508"},
+    "sell1": {"money": 21, "items": "000101050508"},
+    "sell2": {"money": 41, "items": "000001050508"},
+    "sell3": {"money": 61, "items": "000000050508"},
+    "choose": {"money": 61, "items": "000000050508"},
+    "buy": {"money": 21, "items": "010000050508"},
+    "price": {"money": 21, "context": "0c9f27c327"},
+    "paid": {"money": 1}, "rest": {"money": 1, "context": "0c9f27c427"},
+    "done": {"money": 1, "items": "010000050508", "context": "0c9f27c427"},
+    "continue": {"money": 0}, "loaded": {"money": 1, "items": "010000050508", "context": "0c9f270000"}
+  }
+}

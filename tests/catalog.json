@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "scope": "synthetic",
+  "rom_sha256": "870f83f781c103925f206f35b71cdda6a0493e5b4c70d70b49cade145c35f127",
+  "terms": [{"id": "T000001", "meaning": "示例地名", "zh": "示例村"}],
+  "macros": [{"id": "M000001", "meaning": "姓名占位示例", "parameters": ["actor"]}],
+  "records": [{
+    "id": "R000001", "source": "inline",
+    "location": {"offset": 32768, "bank": 2, "cpu": 16384, "length": 12},
+    "terms": ["T000001"],
+    "macros": [{"id": "M000001", "args": ["hero"]}],
+    "controls": ["example-end"],
+    "zh": "{hero}，欢迎来示例村。", "review": "approved"
+  }],
+  "triggers": [
+    {"id": "E000001", "record": "R000001", "region": "demo", "kind": "npc",
+     "entry": {"offset": 16384, "bank": 1, "cpu": 16384, "length": 2},
+     "condition": "first", "speaker": "demo-npc", "compiled": true,
+     "verification": "natural", "evidence": "synthetic-run-1"},
+    {"id": "E000002", "record": "R000001", "region": "demo", "kind": "npc",
+     "entry": {"offset": 16386, "bank": 1, "cpu": 16386, "length": 2},
+     "condition": "repeat", "speaker": "demo-npc", "compiled": false,
+     "verification": "pending", "evidence": null}
+  ]
+}

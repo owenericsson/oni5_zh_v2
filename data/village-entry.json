@@ -1,0 +1,20 @@
+{
+  "rom_sha256": "870f83f781c103925f206f35b71cdda6a0493e5b4c70d70b49cade145c35f127",
+  "scope": "tests/route.json: new/village, near, talk, close, again; hex addresses; not a catalog entry",
+  "evidence": "reports/v0.3.0/M03-02.01.md",
+  "bank": 12,
+  "table_cpu": "4C27",
+  "trigger_cpu": "4C6C",
+  "trigger_ram": "D160",
+  "object_slot": 1,
+  "event": 9,
+  "pointer_cpu": "4C37",
+  "script_cpu": "4EE5",
+  "dispatch": [["61", "783F"], ["57", "6E88"]],
+  "reads": 58,
+  "reads_sha256": "da324ffb9ed15e7b9dd4d8945810324e7e22df0a2858e85ca0ed1a2be215c7d8",
+  "paths": {
+    "talk": {"window": [15439, 15660], "object": 15441, "entry": 15443, "dispatch_57": 15453, "last_read": 15589},
+    "again": {"window": [15879, 16100], "object": 15881, "entry": 15882, "dispatch_57": 15892, "last_read": 16028}
+  }
+}

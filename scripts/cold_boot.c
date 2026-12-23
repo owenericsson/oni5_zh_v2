@@ -10,6 +10,9 @@ static uint8_t boot[256], rom[262144];
 #ifdef ONI_TRACE
 #include "trace.h"
 #endif
+#ifdef ONI_EVENTS
+#include "events.h"
+#endif
 
 static void log_message(GB_gameboy_t *gb, const char *message, GB_log_attributes_t attributes)
 {
@@ -64,6 +67,9 @@ int main(int argc, char **argv)
     GB_set_write_memory_callback(gb, trace_write);
 #endif
     for (int i = 0; i < frames; i++) {
+#ifdef ONI_EVENTS
+        event_frame(gb, i + 1);
+#endif
 #ifdef ONI_TRACE
         trace_frame = i + 1;
 #endif
@@ -93,6 +99,11 @@ int main(int argc, char **argv)
     }
 #ifdef ONI_TRACE
     if (!trace_end(gb)) return 8;
+#endif
+#ifdef ONI_EVENTS
+    if (!events || fclose(events)) return 18;
+    if (names && fclose(names)) return 18;
+    if (windows && fclose(windows)) return 18;
 #endif
     if (route) {
         if (getchar() != EOF) return 14;

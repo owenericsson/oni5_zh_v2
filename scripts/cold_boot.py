@@ -21,7 +21,7 @@ def checked(label, data, expected):
     return data
 
 
-def compile_runner(work, archive, version, *, trace=False):
+def compile_runner(work, archive, version, *, trace=False, events=False):
     core = f'SameBoy-{version}/Core/'
     with tarfile.open(fileobj=io.BytesIO(archive), mode='r:gz') as tar:
         tar.extractall(work, members=[m for m in tar if m.name.startswith(core) and m.isfile()],
@@ -38,7 +38,8 @@ def compile_runner(work, archive, version, *, trace=False):
     trace_store(gb, addr, value);'''))
     runner = work / 'cold-boot'
     subprocess.run(['clang', '-std=gnu11', '-O2', '-DGB_INTERNAL', f'-DGB_VERSION="{version}"',
-                    *(['-DONI_TRACE'] if trace else []), '-I', source, ROOT / 'scripts/cold_boot.c',
+                    *(['-DONI_TRACE'] if trace else []), *(['-DONI_EVENTS'] if events else []),
+                    '-I', source, ROOT / 'scripts/cold_boot.c',
                     *sorted((source / 'Core').glob('*.c')),
                     '-o', runner], cwd=work, check=True, timeout=120)
     return runner

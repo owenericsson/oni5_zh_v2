@@ -33,8 +33,21 @@ def show_address(args: argparse.Namespace) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(prog="python -m scripts.oni5")
     subparsers = parser.add_subparsers(dest="command", required=True)
+    subparsers.add_parser('trace-events', help='verify natural village NPC entry and repeat')
+    coverage = subparsers.add_parser('coverage', help='verify the initial original-ROM coverage inventory')
+    coverage.add_argument('--create', action='store_true', help='create a new snapshot, never overwrite')
+    cross = subparsers.add_parser('crosscheck', help='compare replay consumers and static event extents')
+    cross.add_argument('--create', action='store_true', help='exclusively create the initial comparison')
+    codec = subparsers.add_parser('event-codec', help='check event, list and macro round trips')
+    codec.add_argument('--trace', action='store_true', help='also check natural name and font traces')
+    codec.add_argument('--create', action='store_true', help='write initial audit without overwriting')
+    maps = subparsers.add_parser('map-events', help='rebuild and check static map groups and text evidence')
+    maps.add_argument('--create', action='store_true', help='create missing export directory; never overwrite')
+    catalog = subparsers.add_parser('catalog', help='validate the text and trigger inventory')
+    catalog.add_argument('--fixture', action='store_true', help='check only the synthetic catalog')
     subparsers.add_parser("cold-boot", help="check original DMG and SGB title frames offline")
     subparsers.add_parser('trace-title', help='trace the first title-menu glyph to ROM and VRAM')
+    subparsers.add_parser('trace-windows', help='verify non-story window sources and Select')
     subparsers.add_parser('route', help='replay new game through inn, save and cold reload')
     timing = subparsers.add_parser('timing', help='verify original scene timing and delayed reload alignment')
     timing.add_argument('--fault-test', action='store_true', help='also verify three negative controls')
@@ -57,7 +70,28 @@ def main() -> None:
     mode.add_argument("--table", action="store_true")
     args = parser.parse_args()
     try:
-        if args.command == 'timing':
+        if args.command == 'coverage':
+            from .coverage import check as check_coverage
+            check_coverage(args.create)
+        elif args.command == 'crosscheck':
+            from .crosscheck import check as check_cross
+            check_cross(args.create)
+        elif args.command == 'trace-windows':
+            from .windows import capture
+            capture()
+        elif args.command == 'event-codec':
+            from .event_codec import check_codec
+            check_codec(args.create, args.trace)
+        elif args.command == 'map-events':
+            from .map_events import verify_maps
+            verify_maps(args.create)
+        elif args.command == 'trace-events':
+            from .events import capture
+            capture()
+        elif args.command == 'catalog':
+            from .catalog import check_catalog
+            check_catalog(args.fixture)
+        elif args.command == 'timing':
             from .timing import verify_timing
             verify_timing(args.fault_test)
         elif args.command == 'route':

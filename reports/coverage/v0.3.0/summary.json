@@ -1,0 +1,2422 @@
+{
+  "version": "v0.3.0",
+  "last_verified_build": "original:870f83f781c103925f206f35b71cdda6a0493e5b4c70d70b49cade145c35f127",
+  "inputs": {
+    "data/event-crosscheck.jsonl": "f9f6194c7a6bae58ee96989c9ec7484e0c783f894b70e480d17d872e95a49f72",
+    "data/windows.json": "0e9b25e42a74aea593e36936ab0dc9e0b47d7e4902b1ea582c165cf844744b97",
+    "data/map-events/index.json": "98c0e20174fceda834463e731b4fd05566fb5ff0bafaca4c0a6f6987d181efb6",
+    "data/title-trace.json": "f9aa617ec660f05a2eae0d98ea6a5b34219e2276d7d7faf72e5736e25ba3d263",
+    "data/event-roundtrip.jsonl": "53db24fcaf2a227e81465add585b65bb812305a1a1de93e54c6f0ab6be42bb7c",
+    "data/catalog.json": "05980650913641e0b332df361e6c936b8cd29dd14007d4fd4fb9e2c855998f0f"
+  },
+  "N": 66,
+  "unknown": 2807,
+  "exceptions": [],
+  "fallbacks": null,
+  "reviewed": 0,
+  "compiled": 0,
+  "natural_zh": 0,
+  "missing": [],
+  "batches": [
+    {
+      "region": "M00",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M01",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M02",
+      "module": "map",
+      "N": 0,
+      "unknown": 22
+    },
+    {
+      "region": "M02",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 56
+    },
+    {
+      "region": "M02",
+      "module": "pending",
+      "N": 0,
+      "unknown": 3
+    },
+    {
+      "region": "M03",
+      "module": "map",
+      "N": 0,
+      "unknown": 46
+    },
+    {
+      "region": "M03",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 7
+    },
+    {
+      "region": "M03",
+      "module": "npc",
+      "N": 2,
+      "unknown": 0
+    },
+    {
+      "region": "M03",
+      "module": "pending",
+      "N": 0,
+      "unknown": 6
+    },
+    {
+      "region": "M03",
+      "module": "story",
+      "N": 5,
+      "unknown": 0
+    },
+    {
+      "region": "M04",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M05",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M06",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M07",
+      "module": "map",
+      "N": 0,
+      "unknown": 13
+    },
+    {
+      "region": "M07",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 26
+    },
+    {
+      "region": "M07",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M08",
+      "module": "map",
+      "N": 0,
+      "unknown": 11
+    },
+    {
+      "region": "M08",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 15
+    },
+    {
+      "region": "M08",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M09",
+      "module": "map",
+      "N": 0,
+      "unknown": 3
+    },
+    {
+      "region": "M09",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 15
+    },
+    {
+      "region": "M09",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M0A",
+      "module": "map",
+      "N": 0,
+      "unknown": 4
+    },
+    {
+      "region": "M0A",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 13
+    },
+    {
+      "region": "M0A",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M0B",
+      "module": "map",
+      "N": 0,
+      "unknown": 8
+    },
+    {
+      "region": "M0B",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 17
+    },
+    {
+      "region": "M0B",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M0C",
+      "module": "map",
+      "N": 0,
+      "unknown": 10
+    },
+    {
+      "region": "M0C",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 15
+    },
+    {
+      "region": "M0C",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M0D",
+      "module": "map",
+      "N": 0,
+      "unknown": 5
+    },
+    {
+      "region": "M0D",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 12
+    },
+    {
+      "region": "M0D",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M0E",
+      "module": "map",
+      "N": 0,
+      "unknown": 16
+    },
+    {
+      "region": "M0E",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 3
+    },
+    {
+      "region": "M0E",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M0F",
+      "module": "map",
+      "N": 0,
+      "unknown": 29
+    },
+    {
+      "region": "M0F",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 8
+    },
+    {
+      "region": "M0F",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M10",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M11",
+      "module": "map",
+      "N": 0,
+      "unknown": 16
+    },
+    {
+      "region": "M11",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 24
+    },
+    {
+      "region": "M11",
+      "module": "pending",
+      "N": 0,
+      "unknown": 3
+    },
+    {
+      "region": "M12",
+      "module": "map",
+      "N": 0,
+      "unknown": 8
+    },
+    {
+      "region": "M12",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 3
+    },
+    {
+      "region": "M12",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M13",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 4
+    },
+    {
+      "region": "M13",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M14",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 4
+    },
+    {
+      "region": "M14",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M15",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 3
+    },
+    {
+      "region": "M15",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M16",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 4
+    },
+    {
+      "region": "M16",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M17",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 3
+    },
+    {
+      "region": "M17",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M18",
+      "module": "map",
+      "N": 0,
+      "unknown": 2
+    },
+    {
+      "region": "M18",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 3
+    },
+    {
+      "region": "M18",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M19",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 3
+    },
+    {
+      "region": "M19",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M1A",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 4
+    },
+    {
+      "region": "M1A",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M1B",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 4
+    },
+    {
+      "region": "M1B",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M1C",
+      "module": "map",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M1C",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 3
+    },
+    {
+      "region": "M1C",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M1D",
+      "module": "map",
+      "N": 0,
+      "unknown": 11
+    },
+    {
+      "region": "M1D",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 13
+    },
+    {
+      "region": "M1D",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M1E",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M1F",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M20",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M21",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M22",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M23",
+      "module": "map",
+      "N": 0,
+      "unknown": 17
+    },
+    {
+      "region": "M23",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 3
+    },
+    {
+      "region": "M23",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M24",
+      "module": "map",
+      "N": 0,
+      "unknown": 27
+    },
+    {
+      "region": "M24",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 9
+    },
+    {
+      "region": "M24",
+      "module": "pending",
+      "N": 0,
+      "unknown": 12
+    },
+    {
+      "region": "M25",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M26",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M27",
+      "module": "map",
+      "N": 0,
+      "unknown": 31
+    },
+    {
+      "region": "M27",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 42
+    },
+    {
+      "region": "M27",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M28",
+      "module": "map",
+      "N": 0,
+      "unknown": 32
+    },
+    {
+      "region": "M28",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 3
+    },
+    {
+      "region": "M28",
+      "module": "pending",
+      "N": 0,
+      "unknown": 8
+    },
+    {
+      "region": "M29",
+      "module": "map",
+      "N": 0,
+      "unknown": 55
+    },
+    {
+      "region": "M29",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 25
+    },
+    {
+      "region": "M29",
+      "module": "pending",
+      "N": 0,
+      "unknown": 5
+    },
+    {
+      "region": "M2A",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M2B",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M2C",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M2D",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M2E",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M2F",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M30",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M31",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M32",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M33",
+      "module": "map",
+      "N": 0,
+      "unknown": 18
+    },
+    {
+      "region": "M33",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 13
+    },
+    {
+      "region": "M33",
+      "module": "pending",
+      "N": 0,
+      "unknown": 2
+    },
+    {
+      "region": "M34",
+      "module": "map",
+      "N": 0,
+      "unknown": 107
+    },
+    {
+      "region": "M34",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 28
+    },
+    {
+      "region": "M34",
+      "module": "pending",
+      "N": 0,
+      "unknown": 14
+    },
+    {
+      "region": "M35",
+      "module": "map",
+      "N": 0,
+      "unknown": 35
+    },
+    {
+      "region": "M35",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 5
+    },
+    {
+      "region": "M35",
+      "module": "pending",
+      "N": 0,
+      "unknown": 10
+    },
+    {
+      "region": "M36",
+      "module": "map",
+      "N": 0,
+      "unknown": 11
+    },
+    {
+      "region": "M36",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 3
+    },
+    {
+      "region": "M36",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M37",
+      "module": "map",
+      "N": 0,
+      "unknown": 23
+    },
+    {
+      "region": "M37",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 20
+    },
+    {
+      "region": "M37",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M38",
+      "module": "map",
+      "N": 0,
+      "unknown": 39
+    },
+    {
+      "region": "M38",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 4
+    },
+    {
+      "region": "M38",
+      "module": "pending",
+      "N": 0,
+      "unknown": 20
+    },
+    {
+      "region": "M39",
+      "module": "map",
+      "N": 0,
+      "unknown": 7
+    },
+    {
+      "region": "M39",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 17
+    },
+    {
+      "region": "M39",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M3A",
+      "module": "map",
+      "N": 0,
+      "unknown": 9
+    },
+    {
+      "region": "M3A",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 10
+    },
+    {
+      "region": "M3A",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M3B",
+      "module": "map",
+      "N": 0,
+      "unknown": 3
+    },
+    {
+      "region": "M3B",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 12
+    },
+    {
+      "region": "M3B",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M3C",
+      "module": "map",
+      "N": 0,
+      "unknown": 17
+    },
+    {
+      "region": "M3C",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 2
+    },
+    {
+      "region": "M3C",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M3D",
+      "module": "map",
+      "N": 0,
+      "unknown": 25
+    },
+    {
+      "region": "M3D",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 4
+    },
+    {
+      "region": "M3D",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M3E",
+      "module": "map",
+      "N": 0,
+      "unknown": 145
+    },
+    {
+      "region": "M3E",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 9
+    },
+    {
+      "region": "M3E",
+      "module": "pending",
+      "N": 0,
+      "unknown": 29
+    },
+    {
+      "region": "M3F",
+      "module": "map",
+      "N": 0,
+      "unknown": 5
+    },
+    {
+      "region": "M3F",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 22
+    },
+    {
+      "region": "M3F",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M40",
+      "module": "map",
+      "N": 0,
+      "unknown": 8
+    },
+    {
+      "region": "M40",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 5
+    },
+    {
+      "region": "M40",
+      "module": "pending",
+      "N": 0,
+      "unknown": 2
+    },
+    {
+      "region": "M41",
+      "module": "map",
+      "N": 0,
+      "unknown": 27
+    },
+    {
+      "region": "M41",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 3
+    },
+    {
+      "region": "M41",
+      "module": "pending",
+      "N": 0,
+      "unknown": 4
+    },
+    {
+      "region": "M42",
+      "module": "map",
+      "N": 0,
+      "unknown": 48
+    },
+    {
+      "region": "M42",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 44
+    },
+    {
+      "region": "M42",
+      "module": "pending",
+      "N": 0,
+      "unknown": 9
+    },
+    {
+      "region": "M43",
+      "module": "map",
+      "N": 0,
+      "unknown": 86
+    },
+    {
+      "region": "M43",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 10
+    },
+    {
+      "region": "M43",
+      "module": "pending",
+      "N": 0,
+      "unknown": 36
+    },
+    {
+      "region": "M44",
+      "module": "map",
+      "N": 0,
+      "unknown": 8
+    },
+    {
+      "region": "M44",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 3
+    },
+    {
+      "region": "M44",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M45",
+      "module": "map",
+      "N": 0,
+      "unknown": 23
+    },
+    {
+      "region": "M45",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M45",
+      "module": "pending",
+      "N": 0,
+      "unknown": 3
+    },
+    {
+      "region": "M46",
+      "module": "map",
+      "N": 0,
+      "unknown": 101
+    },
+    {
+      "region": "M46",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 3
+    },
+    {
+      "region": "M46",
+      "module": "pending",
+      "N": 0,
+      "unknown": 45
+    },
+    {
+      "region": "M47",
+      "module": "map",
+      "N": 0,
+      "unknown": 75
+    },
+    {
+      "region": "M47",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M47",
+      "module": "pending",
+      "N": 0,
+      "unknown": 3
+    },
+    {
+      "region": "M48",
+      "module": "map",
+      "N": 0,
+      "unknown": 21
+    },
+    {
+      "region": "M48",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 8
+    },
+    {
+      "region": "M48",
+      "module": "pending",
+      "N": 0,
+      "unknown": 4
+    },
+    {
+      "region": "M49",
+      "module": "map",
+      "N": 0,
+      "unknown": 24
+    },
+    {
+      "region": "M49",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 14
+    },
+    {
+      "region": "M49",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M4A",
+      "module": "map",
+      "N": 0,
+      "unknown": 12
+    },
+    {
+      "region": "M4A",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 7
+    },
+    {
+      "region": "M4A",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M4B",
+      "module": "map",
+      "N": 0,
+      "unknown": 69
+    },
+    {
+      "region": "M4B",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 8
+    },
+    {
+      "region": "M4B",
+      "module": "pending",
+      "N": 0,
+      "unknown": 17
+    },
+    {
+      "region": "M4C",
+      "module": "map",
+      "N": 0,
+      "unknown": 18
+    },
+    {
+      "region": "M4C",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 11
+    },
+    {
+      "region": "M4C",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M4D",
+      "module": "map",
+      "N": 0,
+      "unknown": 21
+    },
+    {
+      "region": "M4D",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 12
+    },
+    {
+      "region": "M4D",
+      "module": "pending",
+      "N": 0,
+      "unknown": 8
+    },
+    {
+      "region": "M4E",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M4F",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M50",
+      "module": "map",
+      "N": 0,
+      "unknown": 3
+    },
+    {
+      "region": "M50",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 12
+    },
+    {
+      "region": "M50",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M51",
+      "module": "map",
+      "N": 0,
+      "unknown": 4
+    },
+    {
+      "region": "M51",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 14
+    },
+    {
+      "region": "M51",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M52",
+      "module": "map",
+      "N": 0,
+      "unknown": 5
+    },
+    {
+      "region": "M52",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 15
+    },
+    {
+      "region": "M52",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M53",
+      "module": "map",
+      "N": 0,
+      "unknown": 12
+    },
+    {
+      "region": "M53",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 22
+    },
+    {
+      "region": "M53",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M54",
+      "module": "map",
+      "N": 0,
+      "unknown": 3
+    },
+    {
+      "region": "M54",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 17
+    },
+    {
+      "region": "M54",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M55",
+      "module": "map",
+      "N": 0,
+      "unknown": 2
+    },
+    {
+      "region": "M55",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 3
+    },
+    {
+      "region": "M55",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M56",
+      "module": "map",
+      "N": 0,
+      "unknown": 5
+    },
+    {
+      "region": "M56",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 7
+    },
+    {
+      "region": "M56",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M57",
+      "module": "map",
+      "N": 0,
+      "unknown": 4
+    },
+    {
+      "region": "M57",
+      "module": "no-text-root",
+      "N": 0,
+      "unknown": 7
+    },
+    {
+      "region": "M57",
+      "module": "pending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M58",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M59",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M5A",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M5B",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M5C",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M5D",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M5E",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M5F",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M60",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M61",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M62",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M63",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M64",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M65",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M66",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M67",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M68",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M69",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M6A",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M6B",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M6C",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M6D",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M6E",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M6F",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M70",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M71",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M72",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M73",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M74",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M75",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M76",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M77",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M78",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M79",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M7A",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M7B",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M7C",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M7D",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M7E",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M7F",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M80",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M81",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M82",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M83",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M84",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M85",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M86",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M87",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M88",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M89",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M8A",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M8B",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M8C",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M8D",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M8E",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M8F",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M90",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M91",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M92",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M93",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M94",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M95",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M96",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M97",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M98",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M99",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M9A",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M9B",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M9C",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M9D",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M9E",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "M9F",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MA0",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MA1",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MA2",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MA3",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MA4",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MA5",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MA6",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MA7",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MA8",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MA9",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MAA",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MAB",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MAC",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MAD",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MAE",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MAF",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MB0",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MB1",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MB2",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MB3",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MB4",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MB5",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MB6",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MB7",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MB8",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MB9",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MBA",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MBB",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MBC",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MBD",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MBE",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MBF",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MC0",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MC1",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MC2",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MC3",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MC4",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MC5",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MC6",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MC7",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MC8",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MC9",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MCA",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MCB",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MCC",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MCD",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MCE",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MCF",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MD0",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MD1",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MD2",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MD3",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MD4",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MD5",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MD6",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MD7",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MD8",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MD9",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MDA",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MDB",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MDC",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MDD",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MDE",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MDF",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "ME0",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "ME1",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "ME2",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "ME3",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "ME4",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "ME5",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "ME6",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "ME7",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "ME8",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "ME9",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MEA",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MEB",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MEC",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MED",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MEE",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MEF",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MF0",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MF1",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MF2",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MF3",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MF4",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MF5",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MF6",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MF7",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MF8",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MF9",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MFA",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MFB",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MFC",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MFD",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MFE",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "MFF",
+      "module": "empty-slot",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "cross-region",
+      "module": "battle",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "cross-region",
+      "module": "ending",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "cross-region",
+      "module": "inn",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "cross-region",
+      "module": "item",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "cross-region",
+      "module": "select",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "cross-region",
+      "module": "shop",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "cross-region",
+      "module": "spell",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "cross-region",
+      "module": "start",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "cross-region",
+      "module": "status",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "cross-region",
+      "module": "system",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "cross-region",
+      "module": "title",
+      "N": 0,
+      "unknown": 1
+    },
+    {
+      "region": "interface",
+      "module": "start",
+      "N": 4,
+      "unknown": 4
+    },
+    {
+      "region": "interface",
+      "module": "status",
+      "N": 2,
+      "unknown": 35
+    },
+    {
+      "region": "interface",
+      "module": "system",
+      "N": 3,
+      "unknown": 9
+    },
+    {
+      "region": "opening",
+      "module": "battle",
+      "N": 3,
+      "unknown": 22
+    },
+    {
+      "region": "opening",
+      "module": "naming",
+      "N": 0,
+      "unknown": 13
+    },
+    {
+      "region": "opening",
+      "module": "story",
+      "N": 34,
+      "unknown": 0
+    },
+    {
+      "region": "party",
+      "module": "select",
+      "N": 1,
+      "unknown": 0
+    },
+    {
+      "region": "route-inn",
+      "module": "inn",
+      "N": 5,
+      "unknown": 8
+    },
+    {
+      "region": "route-shop",
+      "module": "item",
+      "N": 0,
+      "unknown": 9
+    },
+    {
+      "region": "route-shop",
+      "module": "shop",
+      "N": 7,
+      "unknown": 83
+    },
+    {
+      "region": "unmapped",
+      "module": "candidate",
+      "N": 0,
+      "unknown": 25
+    }
+  ]
+}

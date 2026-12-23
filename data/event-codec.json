@@ -1,0 +1,19 @@
+{
+  "rom": "870f83f781c103925f206f35b71cdda6a0493e5b4c70d70b49cade145c35f127",
+  "scope": "57 dialogue, 5F source rows and counted 0C macro table only",
+  "evidence": "reports/v0.3.0/M03-03.md",
+  "font_sha256": "428429c4314b98eb6f04f35ce47e317cd022920e3e6c85673ddbb6cec0100b40",
+  "glyphs": {
+    "00": "ぁぃぅぇぉゃゅょっあいうえおかき",
+    "10": "くけこさしすせそたちつてとなにぬ",
+    "20": "ねのはひふへほまみむめもやゆよら",
+    "30": "りるれろわをんー、。…「」〃・",
+    "40": "0123456789？！",
+    "4D": "　『』",
+    "60": "がぎぐげござじずぜぞだぢづでどぱ",
+    "70": "ぴぷぺぽばびぶべぼ"
+  },
+  "controls": {"57":{"7C":"clear-reset","7D":"line","7E":"wait-reset","7F":"end"},"5F":{"7D":"row","7F":"end"}},
+  "name": {"code":128,"source":"D000","read":"1743","exit":"174C"},
+  "table": {"base":512,"slots":86,"first":686,"end":1233}
+}

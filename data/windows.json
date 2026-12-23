@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "rom": "870f83f781c103925f206f35b71cdda6a0493e5b4c70d70b49cade145c35f127",
+  "evidence": "reports/v0.3.0/M03-04.md",
+  "trace": {"dmg":"0020abfc8cb2959fdf834bf9e93973877616bf8edc84d01ac23ac47075af797b", "sgb":"7ee3a9242a7d8c2a3c47e5e88a9afb543abdff9f67bda70f349efd202e6fa8dd"},
+  "select_map": "4b3c84f558e8e16be741dcda42426c95d180fbd23fcf39126131eb9679f6c723",
+  "select_span": ["08:5F1B", "08:5F3D"],
+  "title": "data/title-trace.json",
+  "fields": ["route_segment", "source", "return_pc"],
+  "entries": {
+    "start": {"owner":"M07-03", "samples":[["start","01:6586","14E8"],["start","01:658C","14E8"],["start","01:6592","14E8"],["start","01:6598","14E8"]], "gap":"追设置、速度及确认子页的读取和退出。"},
+    "select": {"owner":"M06-04", "special":"select_span", "samples":[], "gap":"仅双人住宿存档后；补单人、离队与其他剧情标志组合。"},
+    "status": {"owner":"M07-04", "samples":[["menu1","01:669B","14E8"],["menu2","01:669B","14E8"],["solo","WRAM:D391","1E4F"],["pair","WRAM:D391","1E4F"]], "gap":"A 主命令和成员选择已见；追 D391 写入者并进入角色详情逐字段核对。"},
+    "system": {"owner":"M07-05", "samples":[["save","00:134A","12F5"],["save","00:1299","14E8"],["save","00:129D","14E8"],["save","WRAM:D39E","1E4F"],["sell1","00:134A","12F5"]], "gap":"保存与交易共享确认；追槽名组装、覆盖、取消及可达失败提示。"},
+    "shop": {"owner":"M08-03", "samples":[["stock","01:72EC","71F8"],["stock","01:7149","722E"],["stock","01:72DA","14E8"],["stock","01:72E0","14E8"],["stock","01:72E6","14E8"],["buy","01:763D","75CC"]], "gap":"仅村内道具屋；补不同商店、地区差异、满包及余额不足。"},
+    "inn": {"owner":"M08-02", "samples":[["price","01:713F","701E"],["price","01:7143","70C5"],["price","01:7149","7033"],["price","01:7137","14E8"],["price","01:713B","14E8"],["price","WRAM:D365","70DF"]], "gap":"追报价数字生成和其他客栈，补拒绝、余额不足、重入。"},
+    "item": {"owner":"M07-01", "samples":[["stock","WRAM:D368","68B2"],["stock","WRAM:D365","7380"]], "gap":"只见列表名和说明缓冲；从写入点反查物品 ID 对应的 ROM 表和背包复用。"},
+    "spell": {"owner":"M07-01", "samples":[], "gap":"首战术命令不等于法术资料；待习得后对照场内外名称、说明与消耗。"},
+    "battle": {"owner":"M09-01", "samples":[["fight","01:54E7","14E8"],["fight","01:4620","14E8"],["fight","01:4625","14E8"],["fight","WRAM:D365","263D"],["reward","WRAM:D365","5D7B"]], "gap":"首战指令与消息消费点；追敌名、目标选择及消息队列上游，异常与奖励转 M09-02/03。"},
+    "title": {"owner":"M09-04", "special":"title", "samples":[], "gap":"只证首个菜单字的图块与地图来源；补标志、其他菜单图形和 SGB 边框。"},
+    "ending": {"owner":"M09-04", "samples":[], "gap":"路线未到结局；通关回放时按字幕、署名和静态图形分别追 VRAM 写入与上游资源。"}
+  }
+}

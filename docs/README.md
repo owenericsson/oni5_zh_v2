@@ -6,6 +6,13 @@
 
 | 要回答的问题 | 从哪里开始 |
 |---|---|
+| 初版 N、未知和共享触发如何计数？ | [查询与复验](guides/coverage.md) · [区域统计](../reports/coverage/v0.3.0/summary.json) · [验收报告](../reports/v0.3.0/acceptance.md) |
+| 哪些实际入口不在地图清单？哪些静态记录尚未触发或被共享？ | [核对方法](reverse/crosscheck.md) · [逐项差集](../data/event-crosscheck.jsonl) · [证据](../reports/v0.3.0/M03-05.md) |
+| 如何定位非剧情窗口并区分 ROM、缓冲和未触发项？ | [入口与证据](reverse/windows.md) · [分类清单](../data/windows.json) · [双机型复核](../reports/v0.3.0/M03-04.md) |
+| 如何核对字符、宏和动态姓名，逐条验证无损往返？ | [原版事件编解码](reverse/event-codec.md) · [机器表](../data/event-codec.json) · [逐条清单](../data/event-roundtrip.jsonl) · [报告](../reports/v0.3.0/M03-03.md) |
+| 如何区分文字指令、指针和误命中？怎样查看各图分支和未知停址？ | [分类与路径规则](reverse/map-events.md) · [分组索引](../data/map-events/index.json) · [样本](../reports/v0.3.0/M03-02.02.md) · [批次差集](../reports/v0.3.0/M03-02.03.md) |
+| 进村首谈和重谈会选不同脚本吗？ | [实测入口图](reverse/village-entry.md) · [地址和帧窗](../data/village-entry.json) · [双机型验证](../reports/v0.3.0/M03-02.01.md) |
+| 同一段文字从不同分支触发，怎么登记和验证？ | [清单字段与操作](guides/m03-catalog.md) · [正式表](../data/catalog.json) · [合成验证](../reports/v0.3.0/M03-01.md) |
 | 如何从无档新游戏复现首战、重谈、入队、交易、住宿和读档？ | [自然路线与判据](guides/m02-route.md) · [场景字段](../data/route.json) · [双机型证据](../reports/v0.2.0/M02-04.md) |
 | 如何确认单帧错字、错状态、超时都能报错？ | [故障复验与存档保护](guides/m02-timing.md#故障复验与存档保护) · [M02 验收报告](../reports/v0.2.0/acceptance.md) |
 | 原版何时出现和消失？错开输入后怎么比？ | [测量、预算与对齐](guides/m02-timing.md) · [事件表](../data/timing.json) · [实测结果](../reports/v0.2.0/M02-05.md) |

@@ -166,6 +166,88 @@
 | 新增 | 里程碑报告 | [v0.2.0 验收报告](reports/v0.2.0/acceptance.md)汇总基线、预算、故障验证、指纹及限制。 |
 | 修改 | 导航与管理 | [文档索引](docs/README.md)、[台账](TASKS.md)和本索引回链。 |
 
+## M03 · v0.3.0 文本地图与分母
+
+### M03-01
+
+| 变更 | 类型 | 产物与用途 |
+|---|---|---|
+| 新增 | 清单与校验 | [正式表](data/catalog.json)、[校验器](scripts/catalog.py)分开登记记录和触发上下文。 |
+| 新增 | 测试与证据 | [共享分支样例](tests/catalog.json)、[回归](tests/test_m03_01.py)、[字段指南](docs/guides/m03-catalog.md)、[验收记录](reports/v0.3.0/M03-01.md)。 |
+| 修改 | 入口与导航 | [命令入口](scripts/oni5.py)增加 `catalog`；同步[技术索引](docs/README.md)、[台账](TASKS.md)及本索引。 |
+
+### M03-02.01
+
+| 变更 | 类型 | 产物与用途 |
+|---|---|---|
+| 新增 | 逆向与验证 | [入口图](docs/reverse/village-entry.md)、[地址和路径](data/village-entry.json)、[报告](reports/v0.3.0/M03-02.01.md)；私有轨迹 `local/m03/village-3_gcnlk_/{dmg,sgb}/events.bin`，指纹见报告。 |
+| 新增 | 追踪与测试 | [指令采样](scripts/events.h)、[读取校验](scripts/events.py)、[反例](tests/test_m03_02.py)。 |
+| 修改 | 入口与导航 | [命令](scripts/oni5.py)、[核心编译](scripts/cold_boot.py)、[回放器](scripts/cold_boot.c)增加可选追踪；同步[技术索引](docs/README.md)、[台账](TASKS.md)及本索引。 |
+
+### M03-02.02
+
+| 变更 | 类型 | 产物与用途 |
+|---|---|---|
+| 新增 | 分类与保护 | [分类器和路径解析](scripts/map_events.py)、[样本与停址测试](tests/test_map_events.py)、[逆向说明](docs/reverse/map-events.md)、[分类报告](reports/v0.3.0/M03-02.02.md)；重跑私有轨迹 `local/m03/village-cmkds9__/{dmg,sgb}/events.bin`，指纹见报告。 |
+| 修改 | 命令与导航 | [统一入口](scripts/oni5.py) 增加 map-events；同步[技术索引](docs/README.md)、[台账](TASKS.md)与本索引。 |
+
+### M03-02.03
+
+| 变更 | 类型 | 产物与用途 |
+|---|---|---|
+| 新增 | 入口、条件和调查清单 | [索引与候选](data/map-events/index.json)、[0C](data/map-events/0C.jsonl)、[0D](data/map-events/0D.jsonl)、[0E](data/map-events/0E.jsonl)、[0F](data/map-events/0F.jsonl)、[批次报告](reports/v0.3.0/M03-02.03.md)。 |
+| 共用 | 导出与检查 | 复用[分类工具、测试和说明](#m03-0202)导出四组、核对差集；同步[技术索引](docs/README.md)、[台账](TASKS.md)与本索引。 |
+
+### M03-03.01
+
+| 变更 | 类型 | 产物与用途 |
+|---|---|---|
+| 新增 | 映射与验证 | [机器表](data/event-codec.json)、[编解码器](scripts/event_codec.py)、[回归测试](tests/test_m03_03.py)、[原理](docs/reverse/event-codec.md)、[三项共用报告](reports/v0.3.0/M03-03.md)。 |
+| 修改 | 命令与导航 | [统一入口](scripts/oni5.py)、[技术索引](docs/README.md)、[台账](TASKS.md)与本索引。 |
+
+### M03-03.02
+
+| 变更 | 类型 | 产物与用途 |
+|---|---|---|
+| 修改 | 自然取样 | [采样回调](scripts/events.h)、[核心入口](scripts/cold_boot.c)、[回放](scripts/events.py)支持可选姓名与字形核对；私有 `local/m03/village-vzu5zwm_/{dmg,sgb}/{font-name,names,events}.bin` 指纹见[报告](reports/v0.3.0/M03-03.md#02-宏参数和姓名)。共用[编解码与测试](#m03-0301)。 |
+
+### M03-03.03
+
+| 变更 | 类型 | 产物与用途 |
+|---|---|---|
+| 新增 | 字节比较 | [逐条清单](data/event-roundtrip.jsonl)，含全部比较位置、摘要和根关联；[差集报告](reports/v0.3.0/M03-03.md#03-逐条差集)。共用[工具和索引](#m03-0301)。 |
+
+### M03-04.01
+
+| 变更 | 类型 | 产物与用途 |
+|---|---|---|
+| 新增 | 三项共用入口盘点 | [分类表](data/windows.json)、[验证器](scripts/windows.py)、[反例](tests/test_m03_04.py)、[说明](docs/reverse/windows.md)、[证据](reports/v0.3.0/M03-04.md)。私有 `local/m03/windows-r9xtvh1e/`、`local/m03/windows-t5wzttht/` 两轮双机原始轨迹，指纹见报告。 |
+| 修改 | 追踪与导航 | [回调](scripts/events.h)、[运行器](scripts/cold_boot.c)、[命令](scripts/oni5.py)、[文档索引](docs/README.md)、[台账](TASKS.md)和本索引。 |
+
+### M03-04.02
+
+共用[盘点工具和分类表](#m03-0401)，新增 shop、inn、item、spell 条目；无另存副本。[服务与资料证据](reports/v0.3.0/M03-04.md#02-服务和资料)。
+
+### M03-04.03
+
+共用[盘点工具和分类表](#m03-0401)，新增 battle、title、ending 条目，复用[标题样本](data/title-trace.json)。[战斗与图形证据](reports/v0.3.0/M03-04.md#03-战斗和图形)。
+
+### M03-05.01
+
+新增[核对器](scripts/crosscheck.py)、[双向明细](data/event-crosscheck.jsonl)、[测试](tests/test_m03_05.py)、[规则](docs/reverse/crosscheck.md)、[报告](reports/v0.3.0/M03-05.md)。修改[采样](scripts/events.h)、[回放与读档](scripts/windows.py)、[命令](scripts/oni5.py)、[导航](docs/README.md)、[台账](TASKS.md)和本索引。双机私有全程与重启轨迹 `local/m03/windows-ldeyxf6h/`、`local/m03/windows-w04ijxpa/`，指纹见明细首行。
+
+### M03-05.02
+
+共用[双向工具和数据](#m03-0501)，反向行列各静态区间、根、未触发及可达性缺口，无独立副本。[反查证据](reports/v0.3.0/M03-05.md#02-静态反查)。
+
+### M03-06.01
+
+新增[生成器](scripts/coverage.py)、[触发和调查项](reports/coverage/v0.3.0/contexts.jsonl)、[分区汇总及指纹](reports/coverage/v0.3.0/summary.json)、[指南](docs/guides/coverage.md)；修改[命令](scripts/oni5.py)、[导航](docs/README.md)、[任务台账](TASKS.md)及本索引。不替代 M03-05 核对明细。
+
+### M03-06.02
+
+新增[共享分支与差集测试](tests/test_m03_06.py)、[v0.3.0 验收报告](reports/v0.3.0/acceptance.md)，共用[覆盖清单](#m03-0601)。私有复验：`local/m03/village-tugl6phd/`、`local/m03/village-zfdp2wxz/` 村庄和姓名；`local/m03/windows-7lg8r0ec/`、`local/m03/windows-bnuu7pgd/` 窗口及全程；`local/m02/trace-v_t7us6o/`、`local/m02/route-xg1pmzki/` 标题与电池读档。指纹和复验口径见报告及其分项链接。
+
 ## 后续登记格式
 
 在对应里程碑下以任务 ID 作三级标题，沿用「变更｜类型｜产物与用途」三列。无独立产物时用一句「无独立产物，见[验收证据]」并链接实际记录。台账在任务行链接对应标题，例如 `[产物](ARTIFACTS.md#m01-03)`。

@@ -1,0 +1,9 @@
+{
+  "id": "probe.forest.warning",
+  "source": "EV-57-4E81",
+  "map": 57,
+  "event": 7,
+  "next": 216722,
+  "next_opcode": 0,
+  "lines": ["小心点！", "森林里有隐忍出没啊！"]
+}

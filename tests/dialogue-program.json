@@ -1,0 +1,21 @@
+{
+  "heroes": ["琥金丸", "小明"],
+  "macros": {"41": "村长", "78": "！", "74": "森林"},
+  "records": [
+    {
+      "id": "probe.branch", "source": "EV-57-32A2", "map": 35, "event": 4,
+      "next": 209599, "next_opcode": 86,
+      "tokens": [
+        {"control":"clear-reset"}, {"macro":41}, "说前面的山路很危险。",
+        {"control":"line"}, "千万要小心，", {"name":"hero"}, {"macro":78},
+        {"control":"wait-reset"}, {"control":"clear-reset"},
+        "别独自走进", {"macro":74}, "深处啊！", {"control":"end"}
+      ]
+    },
+    {
+      "id": "probe.long", "source": "EV-57-4E81", "map": 57, "event": 7,
+      "next": 216722, "next_opcode": 0,
+      "tokens": ["前面的山路非常危险，", {"control":"line"}, "千万别独自走进森林深处！", {"control":"end"}]
+    }
+  ]
+}

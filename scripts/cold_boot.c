@@ -5,7 +5,10 @@
 #include <string.h>
 
 static uint32_t pixels[256 * 224];
-static uint8_t boot[256], rom[262144];
+static uint8_t boot[256], rom[524288];
+#ifdef ONI_PROTOTYPE
+#include "prototype.h"
+#endif
 
 #ifdef ONI_TRACE
 #include "trace.h"
@@ -31,8 +34,12 @@ int main(int argc, char **argv)
     int frames = atoi(argv[2]), step = atoi(argv[3]);
     bool route = !strcmp(argv[3], "route");
     bool replay = !strcmp(argv[3], "replay") || route;
+    size_t rom_size = 262144;
+#ifdef ONI_PROTOTYPE
+    if (getenv("ONI_EXPAND")) rom_size *= 2;
+#endif
     if (frames <= 0 || (!replay && step <= 0) || fread(boot, 1, sizeof boot, stdin) != sizeof boot ||
-        fread(rom, 1, sizeof rom, stdin) != sizeof rom || (!replay && getchar() != EOF)) return 3;
+        fread(rom, 1, rom_size, stdin) != rom_size || (!replay && getchar() != EOF)) return 3;
     GB_random_seed(1);
     GB_model_t model = sgb ? GB_MODEL_SGB_NTSC : GB_MODEL_DMG_B;
     GB_gameboy_t *gb = GB_init(GB_alloc(), model);
@@ -43,7 +50,7 @@ int main(int argc, char **argv)
     GB_set_pixels_output(gb, pixels);
     GB_set_emulate_joypad_bouncing(gb, false);
     GB_load_boot_rom_from_buffer(gb, boot, sizeof boot);
-    GB_load_rom_from_buffer(gb, rom, sizeof rom);
+    GB_load_rom_from_buffer(gb, rom, rom_size);
     if (route) {
         GB_set_async_input_callback(gb, NULL); /* stdin carries a binary route, not debugger commands. */
         uint32_t n;
@@ -66,7 +73,18 @@ int main(int argc, char **argv)
     GB_set_read_memory_callback(gb, trace_read);
     GB_set_write_memory_callback(gb, trace_write);
 #endif
+#ifdef ONI_TILES
+    extern void tiles_begin(GB_gameboy_t *);
+    extern void tiles_flush(GB_gameboy_t *, unsigned);
+    tiles_begin(gb);
+#endif
+#ifdef ONI_PROTOTYPE
+    proto_begin(gb);
+#endif
     for (int i = 0; i < frames; i++) {
+#ifdef ONI_PROTOTYPE
+        proto_n = i+1;
+#endif
 #ifdef ONI_EVENTS
         event_frame(gb, i + 1);
 #endif
@@ -78,6 +96,12 @@ int main(int argc, char **argv)
         if (keys == EOF) break; /* Host stopped at a breakpoint. */
         GB_set_key_mask(gb, keys);
         GB_run_frame(gb);
+#ifdef ONI_PROTOTYPE
+        proto_end(gb);
+#endif
+#ifdef ONI_TILES
+        tiles_flush(gb, i + 1);
+#endif
         if (route) {
             int sample = getchar();
             if (sample == EOF) return 15;

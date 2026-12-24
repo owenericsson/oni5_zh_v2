@@ -21,12 +21,15 @@ def checked(label, data, expected):
     return data
 
 
-def compile_runner(work, archive, version, *, trace=False, events=False):
+def compile_runner(work, archive, version, *, trace=False, events=False, tiles=False, prototype=False):
     core = f'SameBoy-{version}/Core/'
     with tarfile.open(fileobj=io.BytesIO(archive), mode='r:gz') as tar:
         tar.extractall(work, members=[m for m in tar if m.name.startswith(core) and m.isfile()],
                        filter='data')
     source = work / f'SameBoy-{version}'
+    if tiles:
+        from .tile_hooks import instrument
+        instrument(source / 'Core')
     if trace:
         memory = source / 'Core/memory.c'
         code = memory.read_text()
@@ -39,6 +42,7 @@ def compile_runner(work, archive, version, *, trace=False, events=False):
     runner = work / 'cold-boot'
     subprocess.run(['clang', '-std=gnu11', '-O2', '-DGB_INTERNAL', f'-DGB_VERSION="{version}"',
                     *(['-DONI_TRACE'] if trace else []), *(['-DONI_EVENTS'] if events else []),
+                    *(['-DONI_TILES'] if tiles else []), *(['-DONI_PROTOTYPE'] if prototype else []),
                     '-I', source, ROOT / 'scripts/cold_boot.c',
                     *sorted((source / 'Core').glob('*.c')),
                     '-o', runner], cwd=work, check=True, timeout=120)

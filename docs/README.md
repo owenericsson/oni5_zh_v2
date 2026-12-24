@@ -6,6 +6,19 @@
 
 | 要回答的问题 | 从哪里开始 |
 |---|---|
+| 如何验证原位中文短句保留换行和下一事件？ | [等长编译与静态后继](guides/inline-dialogue.md) |
+| 姓名、宏和超长译文如何保留等待并返回原分支？ | [展开检查、重定位与拒绝验证](guides/dialogue-program.md) |
+| 滚动、姓名、选择和商店何时仍占用图案？ | [逐帧生命周期](reverse/tile-lifetime.md) · [ADR-002](decisions/ADR-002-tile-lifetime.md) · [双机摘要](../data/tile-lifetime.json) |
+| 如何预排字形、拒绝不安全替换、复验选择两支？ | [资源计划](guides/tile-plan.md) · [客栈分支](guides/choice-route.md) · [样机设计](decisions/ADR-003-prototype.md) |
+| 如何单独定位客栈光标、调色板和退出差异？ | [四路失败对照](decisions/ADR-003-prototype.md#四路失败对照) · [客栈整合回归](decisions/ADR-003-prototype.md#客栈整合回归) |
+| 如何重建并逐路核对客栈选择及后继？ | [客栈四路复验](decisions/ADR-003-prototype.md#客栈四路复验) |
+| M04 哪些结论可供 M05 使用？ | [样机取舍与重新评估](decisions/ADR-003-prototype.md#样机取舍与重新评估) · [v0.4.0 验收报告](../reports/v0.4.0/acceptance.md) |
+| 如何在不推迟返回的情况下预载、恢复并复验中文短句？ | [等待分段与连续像素检查](decisions/ADR-003-prototype.md#首谈与重谈验证) |
+| 如何区分主角语义名与原档姓名，避免事件返回即恢复？ | [姓名与下一页](decisions/ADR-003-prototype.md#主角语义名与下一页) |
+| 如何分机复验滚动首行、五行共存和恢复？ | [序章滚动分步复验](decisions/ADR-003-prototype.md#序章滚动分步复验) |
+| 如何生成 12×12 字形索引、排查缺字并反解预览？ | [字形编译与复验](guides/glyph-index.md) |
+| 12×12 在原版对白框能放多少字，如何与 8×8 对照？ | [ADR-001（视觉选定 A）](decisions/ADR-001-font-layout.md) · [样张参数](../data/dialogue-study.json) |
+| 8×8 简中字形从哪来、如何核对许可和辨识度？ | [样字与许可](guides/glyph-sample.md) · [样张](../reports/v0.4.0/glyphs-8x.png) |
 | 初版 N、未知和共享触发如何计数？ | [查询与复验](guides/coverage.md) · [区域统计](../reports/coverage/v0.3.0/summary.json) · [验收报告](../reports/v0.3.0/acceptance.md) |
 | 哪些实际入口不在地图清单？哪些静态记录尚未触发或被共享？ | [核对方法](reverse/crosscheck.md) · [逐项差集](../data/event-crosscheck.jsonl) · [证据](../reports/v0.3.0/M03-05.md) |
 | 如何定位非剧情窗口并区分 ROM、缓冲和未触发项？ | [入口与证据](reverse/windows.md) · [分类清单](../data/windows.json) · [双机型复核](../reports/v0.3.0/M03-04.md) |

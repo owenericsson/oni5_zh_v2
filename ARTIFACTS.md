@@ -248,6 +248,111 @@
 
 新增[共享分支与差集测试](tests/test_m03_06.py)、[v0.3.0 验收报告](reports/v0.3.0/acceptance.md)，共用[覆盖清单](#m03-0601)。私有复验：`local/m03/village-tugl6phd/`、`local/m03/village-zfdp2wxz/` 村庄和姓名；`local/m03/windows-7lg8r0ec/`、`local/m03/windows-bnuu7pgd/` 窗口及全程；`local/m02/trace-v_t7us6o/`、`local/m02/route-xg1pmzki/` 标题与电池读档。指纹和复验口径见报告及其分项链接。
 
+## M04 · v0.4.0
+
+### M04-01.01
+
+| 变更 | 类型 | 产物与用途 |
+|---|---|---|
+| 新增 | 字形预览 | [来源及散列](data/glyph-sample.json)、[生成器](scripts/glyph_sample.py)、[原尺寸](reports/v0.4.0/glyphs-1x.png)、[放大样张](reports/v0.4.0/glyphs-8x.png)；本地输入 `local/m04/fusion-2026.11.10.zip` 不提交。 |
+| 新增 | 设计与验证 | [来源许可、复现及读感](docs/guides/glyph-sample.md) |
+| 新增 | 12×12 离线对照 | [ADR-001](docs/decisions/ADR-001-font-layout.md)、[试句及指纹](data/dialogue-study.json)、[模拟器](scripts/dialogue_study.py)、[边界测试](tests/test_dialogue_study.py)。私有底图 `local/m02/route-xg1pmzki/dmg-1/talk.png`；`local/m04/` 内 `fusion12.zip`、`mock-*.png`、`sizes.png`、`spacing.png`、`leading.png`、`inset.png`、`inset-1x.png` 仅供本地评审。 |
+| 修改 | 共用工具及决策 | [BDF 解码和输出](scripts/glyph_sample.py)、[决策索引](docs/decisions/README.md) |
+| 修改 | 视觉验收 | [D03](CLAUDE.md#d03--模块边界默认策略逐模块验收)、[方案 A 决策及实测边界](docs/decisions/ADR-001-font-layout.md#决策及影响)。负责人确认本地 `local/m04/mock-12-12-16.png` 对应布局，非运行时验收。 |
+| 修改 | 导航 | [文档索引](docs/README.md)、[台账](TASKS.md)及本索引。 |
+
+### M04-01.02
+
+新增[字形编译器](scripts/glyph_index.py)、[正例](tests/glyph-records.json)、[故意缺字](tests/glyph-missing.json)、[回归](tests/test_glyph_index.py)、[格式与实测](docs/guides/glyph-index.md)。修改[共用 BDF 读取](scripts/glyph_sample.py)、[导航](docs/README.md)、[台账](TASKS.md)和本索引。复用 [A 方案字体配置](data/dialogue-study.json)。本地 `local/m04/index01/`、`index02/` 各含 `index.json`、`font.bin`、`preview.png`，`local/m04/reject01/missing.json` 为负例证据，不提交字体子集。
+
+### M04-02.01
+
+新增[等长编译与读回探针](scripts/inline_dialogue.py)、[受控样本](tests/inline-dialogue.json)、[故障测试](tests/test_inline_dialogue.py)、[复验及摘要](docs/guides/inline-dialogue.md)。修改[导航](docs/README.md)、[台账](TASKS.md)与本索引。仅在内存比对，不生成镜像。
+
+### M04-02.02
+
+新增[变量及宏编译](scripts/dialogue_program.py)、[合成样本](tests/dialogue-program.json)、[技术说明](docs/guides/dialogue-program.md)、[编译回归](tests/test_dialogue_program.py)。修改[原位探针](scripts/inline_dialogue.py)共用源区间校验，以及[导航](docs/README.md)、[台账](TASKS.md)与本索引。
+
+### M04-02.03
+
+共用 [M04-02.02](#m04-0202) 的主机目录、读回程序、原版输入和故障测试，见[重定位与返回](docs/guides/dialogue-program.md#重定位与返回)。无独立镜像。
+
+### M04-02.04
+
+共用 [M04-02.02](#m04-0202) 的编译器与[拒绝测试](tests/test_dialogue_program.py)，见[按 ID 拒绝与复验](docs/guides/dialogue-program.md#拒绝与复验)。失败不输出编译产物。
+
+### M04-03.01
+
+新增[采集](scripts/tile_trace.py)、[核心插桩](scripts/tile_hooks.py)、[帧记录](scripts/tile_hooks.c)、[分析](scripts/tile_lifetime.py)、[测试](tests/test_tile_lifetime.py)。修改[临时编译](scripts/cold_boot.py)及[运行器](scripts/cold_boot.c)，仅显式启用。新增[双机摘要](data/tile-lifetime.json)、[生命周期](docs/reverse/tile-lifetime.md)、[ADR-002](docs/decisions/ADR-002-tile-lifetime.md)。私有 `local/m04/tiles-*/{dmg,sgb}/{tiles.bin,anchors.json}` 保存逐帧原版取图及锚点，指纹见摘要。
+
+### M04-03.02
+
+共用 [M04-03.01](#m04-0301)，`scroll.rows` 与[五行共存](docs/reverse/tile-lifetime.md#滚动)，无独立转储。
+
+### M04-03.03
+
+共用 [M04-03.01](#m04-0301)，`chain/choice.quiet` 与[替换边界](docs/reverse/tile-lifetime.md#连续事件与选择)，无运行时补丁。
+
+### M04-03.04
+
+共用 [M04-03.01](#m04-0301)，`shop.choose/buy` 与[缺口分解](docs/reverse/tile-lifetime.md#商店压力)，无商店译文或镜像。
+
+### M04-04.01
+
+新增[图案合成与预排](scripts/tile_plan.py)、[五组样本](tests/tile-plan.json)、[回归](tests/test_tile_plan.py)及[设计](docs/guides/tile-plan.md)。仅主机生成，未授予 VRAM 所有权。
+
+### M04-04.02
+
+共用 [M04-04.01](#m04-0401)，[缺口和旧字保护](docs/guides/tile-plan.md#容量与旧字)，无独立文件。
+
+### M04-04.03
+
+共用 [M04-04.01](#m04-0401)，[分阶段加载与恢复表](docs/guides/tile-plan.md#增量与恢复)，无独立文件。
+
+### M04-04.04
+
+共用 [M04-04.01](#m04-0401)，[动画冲突](docs/guides/tile-plan.md#动画冲突)，无独立文件。
+
+### M04-05.01
+
+新增[样机源码](runtime/dialogue.asm)、[构建器](scripts/prototype_build.py)、[合成布局测试](tests/test_prototype_build.py)、[ADR-003](docs/decisions/ADR-003-prototype.md)。私有 `roms/build/gateway-{a,b}/{prototype.gb,layout.json}` 为可复建的空转发基线，摘要见 ADR。
+
+### M04-05.02
+
+新增[转发见证](scripts/prototype.h)、[回放核对](scripts/prototype_trace.py)、[本地指令检查](scripts/sm83_view.py)，修改[核心编译](scripts/cold_boot.py)及[测试运行器](scripts/cold_boot.c)支持显式扩展镜像；`local/m04/witness-mscrxarc/` 私有原版和空转发对照。结论见[转发契约](docs/decisions/ADR-003-prototype.md#转发契约)。
+
+### M04-05.03
+
+新增[运行时样机](runtime/sample.asm)、[资源组生成](scripts/prototype_resources.py)，修改[构建器](scripts/prototype_build.py)以 `--sample` 单独构建；私有 `roms/build/short-{h,i}/{prototype.gb,layout.json}`，指纹及排除的失败试验见[首谈与重谈验证](docs/decisions/ADR-003-prototype.md#首谈与重谈验证)。
+
+### M04-05.04
+
+新增[逐帧及全程复验](scripts/short_witness.py)，修改[设计索引](docs/README.md)和[样机设计](docs/decisions/ADR-003-prototype.md#首谈与重谈验证)。私有 `local/m04/witness-nfksuapv/` 含原版和候选连续样本、候选全程轨迹；原版全程复用 M04-05.02，复验命令可以重新生成两者。
+
+### M04-06.01
+
+新增[样机文本与预载槽](data/prototype-lines.json)、[揭示回归](tests/test_short_witness.py)。修改[资源生成](scripts/prototype_resources.py)、[构建边界](scripts/prototype_build.py)、[样机](runtime/sample.asm)、[自然验证](scripts/short_witness.py)、[设计索引](docs/README.md)、[姓名方案及指纹](docs/decisions/ADR-003-prototype.md#主角语义名与下一页)。私有 `roms/build/hero-c/`、`local/m04/witness-a07t8c7g/source-{dmg,sgb}/`、`local/m04/witness-1q0qznhi/`、`local/m04/witness-vksnqvfm/` 分别为样机、原版姓名现场、候选姓名现场及短句和全程复测。原版全程同 M04-05.02。
+
+### M04-06.02
+
+新增[分机回放与整屏检查](scripts/scroll_witness.py)、[恢复故障对照](tests/test_scroll_witness.py)。修改[样机文本](data/prototype-lines.json)、[资源预排](scripts/prototype_resources.py)、[构建边界](scripts/prototype_build.py)、[滚动运行时](runtime/sample.asm)、[设计索引](docs/README.md)及[分步证据与指纹](docs/decisions/ADR-003-prototype.md#序章滚动分步复验)。私有样机 `roms/build/scroll-{a,b,check1}/`；`local/m04/witness-w29etwbp/` 为 DMG，`local/m04/witness-q15yiihd/` 为 SGB，`local/m04/witness-ykesr25a/` 为整合回归；原版姓名与全程基线见 M04-06.01、M04-05.02。
+
+### M04-06.03
+
+新增[客栈分支接口](scripts/choice_route.py)、[输入与指纹](tests/choice-route.json)、[路线测试](tests/test_choice_route.py)和[复验说明](docs/guides/choice-route.md)，用于自然按键分支及原版后继核对。
+
+新增[整合回归记录](docs/decisions/ADR-003-prototype.md#客栈整合回归)。私有 `local/m04/` 下 `witness-0sisg6oy/`、`witness-xmcc1zhw/`、`witness-1c3yfbha/` 分别为 pick-f 双机全程、客栈四路、其他场景的采样及检查点。
+
+修改[选择检查器](scripts/choice_witness.py)支持分支筛选和已有采样复核；新增[失败对照](tests/test_choice_witness.py)。修改[设计索引](docs/README.md)和[四路诊断](docs/decisions/ADR-003-prototype.md#四路失败对照)。私有 `local/m04/witness-7o63zrfd/` 为原版、`local/m04/witness-94xj7kqd/` 为未通过的 pick-a 采样。
+
+G1.3b 隔离：[客栈四路复验](docs/decisions/ADR-003-prototype.md#客栈四路复验)。复用私有 `pick-e` 和 `pick-control-menu`，新增本地 `local/m04/witness-28f26bn3/` 双版本 SGB 姓名采样与 `steps.log`，仅作诊断。
+
+G1.3b-06/07：修改[绘制分流](runtime/sample.asm)和[构建边界](scripts/prototype_build.py)，本地 `roms/build/pick-f/` 与 `local/m04/witness-h5pspyv8/` 为独立候选及 SGB 姓名采样。[指纹和限制](docs/decisions/ADR-003-prototype.md#客栈四路复验)。
+
+### M04-06.04
+
+新增[v0.4.0 验收报告](reports/v0.4.0/acceptance.md)，记录重建指纹、测试、范围与限制。修改[工程约定](CLAUDE.md) D01–D04、[测量结论](docs/decisions/ADR-002-tile-lifetime.md)、[样机取舍](docs/decisions/ADR-003-prototype.md#样机取舍与重新评估)、[决策索引](docs/decisions/README.md)与[总索引](docs/README.md)。本地 `roms/build/m04-review-a/`、`roms/build/m04-review-b/` 为独立复建，指纹见报告，镜像不提交。
+
 ## 后续登记格式
 
 在对应里程碑下以任务 ID 作三级标题，沿用「变更｜类型｜产物与用途」三列。无独立产物时用一句「无独立产物，见[验收证据]」并链接实际记录。台账在任务行链接对应标题，例如 `[产物](ARTIFACTS.md#m01-03)`。

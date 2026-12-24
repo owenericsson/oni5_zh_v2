@@ -1,0 +1,7 @@
+{
+  "source": "https://github.com/TakWolf/fusion-pixel-font/releases/download/2026.11.10/fusion-pixel-font-8px-monospaced-bdf-v2026.11.10.zip",
+  "sha256": "f4eb1511153c43019883bd4402457e52ba8ef2062a1445ad9d7cf8ab0e6c5dd3",
+  "member": "fusion-pixel-8px-monospaced-zh_hans.bdf",
+  "notices": ["OFL.txt", "LICENSES/boutique-bitmap-7x7/OFL.txt", "LICENSES/galmuri/LICENSE.txt", "LICENSES/misaki/misaki.txt", "LICENSES/miseki-bitmap/LICENSE.txt"],
+  "lines": ["「琥金丸！」", "隐忍、继承者。", "琥金丸：战斗？", "战斗，战斗……"]
+}

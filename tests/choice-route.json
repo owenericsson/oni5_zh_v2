@@ -1,0 +1,18 @@
+{
+  "reference_sha256": {
+    "dmg": {"yes": "488543f2e03551487d5565e98df77e2e32cfd9b0efce3f87617167079c3067a0", "no": "37311b6ab64aa393d1d77dad431b74fba789863331c8fa5c2885e30869662a85"},
+    "sgb": {"yes": "0e531db2dfc608624e700f7dc51025e57074141f601f9719c5e3b76b0795f8d5", "no": "8a2367a2939220a30cf675da75f60afb50742e56ed460715f7ae7755c26b8384"}
+  },
+  "selection": {"yes": "_120", "no": "D_80"},
+  "tail": {"confirm": "A", "rest": "_1140", "menu": "T_120", "leave": "B_180"},
+  "timing": {
+    "dmg": {
+      "yes": {"reaction": 31368, "farewell": 31669, "next": 31814, "inn_exit": 31820},
+      "no": {"reaction": 31368, "farewell": 31369, "next": 31514, "inn_exit": 31520}
+    },
+    "sgb": {
+      "yes": {"reaction": 31371, "farewell": 31671, "next": 31816, "inn_exit": 31822},
+      "no": {"reaction": 31371, "farewell": 31372, "next": 31517, "inn_exit": 31523}
+    }
+  }
+}

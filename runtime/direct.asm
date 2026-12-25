@@ -1,0 +1,2 @@
+DEF DIRECT EQU 1
+INCLUDE "forward.asm"

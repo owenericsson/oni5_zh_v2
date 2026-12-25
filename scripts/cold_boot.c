@@ -48,6 +48,10 @@ int main(int argc, char **argv)
     GB_set_rgb_encode_callback(gb, rgb);
     GB_set_color_correction_mode(gb, GB_COLOR_CORRECTION_DISABLED);
     GB_set_pixels_output(gb, pixels);
+#ifdef ONI_PROTOTYPE
+    if (getenv("ONI_HIDE_OBJ")) GB_set_object_rendering_disabled(gb, true);
+    if (getenv("ONI_HIDE_BG")) GB_set_background_rendering_disabled(gb, true);
+#endif
     GB_set_emulate_joypad_bouncing(gb, false);
     GB_load_boot_rom_from_buffer(gb, boot, sizeof boot);
     GB_load_rom_from_buffer(gb, rom, rom_size);
@@ -95,9 +99,34 @@ int main(int argc, char **argv)
         if (route && keys == EOF) return 13;
         if (keys == EOF) break; /* Host stopped at a breakpoint. */
         GB_set_key_mask(gb, keys);
+#ifdef ONI_PROTOTYPE
+        if(getenv("ONI_SHADOW")){
+            gb->turbo=true;gb->turbo_dont_skip=true;gb->turbo_cap_multiplier=0;
+            gb->cycles_since_last_sync=0;
+            do{
+                if((following || tail_active) && GB_get_registers(gb)->pc==0xd3d &&
+                   !(GB_read_memory(gb,0xff0f)&5))shadow_sample(gb);
+                GB_run(gb);
+            }while(!gb->vblank_just_occured);
+        }else
+#endif
         GB_run_frame(gb);
 #ifdef ONI_PROTOTYPE
         proto_end(gb);
+        static FILE *display;
+        if (i+1>=3300 && getenv("ONI_DISPLAY")) {
+            int strict=getenv("ONI_RGB")!=NULL;
+            if (!display) display=fopen(strict?"ink.bin":"display.bin","wbx");
+            uint32_t paper=w==160?0xffffff:0xe7f7ff;
+            uint8_t row[160];
+            for (int y=0;y<144;y++) {
+                for (int x=0;x<160;x++) {
+                    uint32_t rgb=pixels[(y+(h-144)/2)*w+x+(w-160)/2]&0xffffff;
+                    row[x]=strict?(rgb==0?0:rgb==paper?255:127):rgb;
+                }
+                if (!display || fwrite(row,1,160,display)!=160) return 81;
+            }
+        }
 #endif
 #ifdef ONI_TILES
         tiles_flush(gb, i + 1);

@@ -1,0 +1,2 @@
+DEF TRIPLE_BENCH EQU 1
+INCLUDE "batch_bench.asm"

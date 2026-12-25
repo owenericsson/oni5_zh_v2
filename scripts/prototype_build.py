@@ -41,7 +41,11 @@ def assemble(work, sample=False):
     if sample:
         from .prototype_resources import prepare
         prepare(work)
-    for name, args in [('rgbasm', ['-Wall','-Werror','-o','main.o',ROOT/'runtime'/source]),
+    return link(work, source)
+
+
+def link(work, source):
+    for name, args in [('rgbasm', ['-Wall','-Werror','-I',ROOT/'runtime','-o','main.o',ROOT/'runtime'/source]),
                        ('rgblink', ['-p','255','-n','main.sym','-o','-','main.o'])]:
         tool = TOOLS/name
         version = subprocess.check_output([tool,'--version'], text=True).strip()
@@ -69,7 +73,21 @@ def layout(rom, linked, syms, sample=False):
         patches.append(dict(id=label,offset=hex(address),expected_hex=before.hex(),replacement_hex=after.hex()))
     append('capacity',0x148,b'\x03',b'\x04')
     unclaimed = bytearray(linked)
-    for label, (lo,hi,original) in (SAMPLE if sample else LIMITS).items():
+    limits = SAMPLE if sample else LIMITS
+    if sample and 'GlyphScroll' in syms:
+        limits={**limits,'GlyphScroll':(0x179f,0x17a2,'cd2918'),
+                'MapScan':(0xc77,0xc7a,'f0905f')}
+        for name in ('GlyphScrollEnd','MapScanEnd'):
+            aliases=[k for k,v in syms.items() if v<0x40000 and v%256==syms[name]%256]
+            if aliases!=[name]:raise ValueError(('ambiguous Gateway return',aliases))
+    if 'FrameExit' in syms:
+        limits={**limits,'FrameExit':(0x1bae,0x1bb1,'210600'),'MapExit':(0x1bd5,0x1bd8,'2183d0')}
+    if sample and 'PageWait' in syms:
+        limits = {**limits,'PageWait':(0x18c1,0x18c4,'cd1a0d')}
+    if sample and 'BoxFill' in syms:
+        limits = {**limits,'BoxFill':(0x1d7c,0x1da2,
+            'd5c5f5cd581df160f5f041e60220faf112f57be6e06f1c7be61fb55ff12520e8c1d17b805fc9')}
+    for label, (lo,hi,original) in limits.items():
         start, stop = syms[label], syms[label+'End']
         if not lo==start<stop<=hi<=len(linked) or (len(original)>2 and stop!=hi):
             raise ValueError('invalid section bounds: '+label)
@@ -88,16 +106,28 @@ def layout(rom, linked, syms, sample=False):
     return output, [(p['id'],p['offset'],len(p['expected_hex'])//2) for p in patches]
 
 
-def build(name, sample=False):
+def build(name, sample=False, compact=None, forward=None, direct=None, empty_gateway=None,box=None,dual=None,keyed=None,probe=None,column_probe=False,release_probe=False):
+    if release_probe:column_probe=True
+    if column_probe and not probe:raise ValueError('column probe needs boundary traces')
+    if probe and not keyed:
+        raise ValueError('probe requires --keyed')
     if not re.fullmatch('[a-z0-9][a-z0-9-]{0,63}',name):
         raise ValueError('invalid build id')
     folder = ROOT/'roms/build'/name
     if folder.exists() or folder.is_symlink():
         raise FileExistsError(folder)
     rom = load_inputs()[-1]
-    with tempfile.TemporaryDirectory(dir=ROOT/'local/m04') as tmp:
-        binary, syms = assemble(Path(tmp), sample)
-        output, regions = layout(rom,binary,syms,sample)
+    traces = keyed or dual or box or empty_gateway or direct or forward or compact
+    if traces is not None:
+        from .combined_resources import check, compile_ticks
+        events = list(compile_ticks(traces, ROOT/'local/m04/fusion12.zip'))
+        binary, syms = check(events, forward=forward is not None, direct=direct is not None,
+                             empty=empty_gateway is not None,box=box is not None,dual=dual is not None,keyed=keyed is not None,probe=probe,column_probe=column_probe,release_probe=release_probe)
+        sample = True
+    else:
+        with tempfile.TemporaryDirectory(dir=ROOT/'local/m04') as tmp:
+            binary, syms = assemble(Path(tmp), sample)
+    output, regions = layout(rom,binary,syms,sample)
     info = dict(source=digest(rom),sha256=digest(output),symbols=syms,regions=regions)
     folder.mkdir(parents=True)
     _write_exclusive(folder/'prototype.gb',output)
@@ -109,5 +139,23 @@ def build(name, sample=False):
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('name')
-    parser.add_argument('--sample',action='store_true')
+    parser.add_argument('--probe',type=Path,metavar='BOUNDARY_TRACES')
+    parser.add_argument('--column-probe',action='store_true')
+    phase=parser.add_mutually_exclusive_group()
+    phase.add_argument('--release-probe',action='store_true')
+    phase.add_argument('--resident-probe',dest='release_probe',action='store_const',const='resident')
+    phase.add_argument('--cycle-probe',dest='release_probe',action='store_const',const='cycle')
+    phase.add_argument('--pair-probe',dest='release_probe',action='store_const',const='pair')
+    phase.add_argument('--draw-group',dest='release_probe',type=lambda name:('draw',name))
+    phase.add_argument('--draw-batch',dest='release_probe',action='store_const',const='batch')
+    phase.add_argument('--draw-glyph',dest='release_probe',action='store_const',const='glyph')
+    mode=parser.add_mutually_exclusive_group()
+    mode.add_argument('--sample',action='store_true')
+    mode.add_argument('--compact',type=Path,metavar='BATCH_TRACES')
+    mode.add_argument('--dual',type=Path,metavar='BATCH_TRACES')
+    mode.add_argument('--keyed',type=Path,metavar='BATCH_TRACES')
+    mode.add_argument('--box',type=Path,metavar='BATCH_TRACES')
+    mode.add_argument('--forward',type=Path,metavar='BATCH_TRACES')
+    mode.add_argument('--direct',type=Path,metavar='BATCH_TRACES')
+    mode.add_argument('--empty-gateway',type=Path,metavar='BATCH_TRACES')
     build(**vars(parser.parse_args()))

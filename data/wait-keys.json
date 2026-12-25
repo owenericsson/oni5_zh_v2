@@ -1,0 +1,385 @@
+{
+  "rom_sha256": "870f83f781c103925f206f35b71cdda6a0493e5b4c70d70b49cade145c35f127",
+  "batch_sha256": "dc75b7507d8065165accdbb870b12c697ba85b4494d6f3f7312d3a13ab94f3b0",
+  "scope": "observed pre-draw waits only; no ownership guarantee",
+  "keys": [
+    {
+      "group": "EV-57-ROM13395:1",
+      "bank": 33,
+      "sp": 57331,
+      "caller": 6340,
+      "text_bank": 4,
+      "cursor": 13257,
+      "sampled_unused_mask": "0xaabe78808db3ff"
+    },
+    {
+      "group": "EV-57-ROM13457:1",
+      "bank": 33,
+      "sp": 57331,
+      "caller": 6340,
+      "text_bank": 4,
+      "cursor": 13422,
+      "sampled_unused_mask": "0xadfe7f8efe16bf"
+    },
+    {
+      "group": "EV-57-ROM1348B:1",
+      "bank": 33,
+      "sp": 57331,
+      "caller": 6340,
+      "text_bank": 4,
+      "cursor": 13483,
+      "sampled_unused_mask": "0xfbff7997c9537f"
+    },
+    {
+      "group": "EV-57-ROM1348B:2",
+      "bank": 33,
+      "sp": 57331,
+      "caller": 6340,
+      "text_bank": 4,
+      "cursor": 13518,
+      "sampled_unused_mask": "0xb46f72ce8839ff"
+    },
+    {
+      "group": "EV-57-ROM1348B:3",
+      "bank": 33,
+      "sp": 57331,
+      "caller": 6340,
+      "text_bank": 4,
+      "cursor": 13563,
+      "sampled_unused_mask": "0x9fff6dd5a6021f"
+    },
+    {
+      "group": "EV-57-ROM1353E:1",
+      "bank": 33,
+      "sp": 57331,
+      "caller": 6340,
+      "text_bank": 4,
+      "cursor": 13636,
+      "sampled_unused_mask": "0xfdff7efffbbfff"
+    },
+    {
+      "group": "EV-57-ROM135EA:1",
+      "bank": 33,
+      "sp": 57331,
+      "caller": 6340,
+      "text_bank": 4,
+      "cursor": 13813,
+      "sampled_unused_mask": "0xbd7f7edefb3fdf"
+    },
+    {
+      "group": "EV-57-ROM136BA:1",
+      "bank": 33,
+      "sp": 57331,
+      "caller": 6340,
+      "text_bank": 4,
+      "cursor": 14032,
+      "sampled_unused_mask": "0xbf33fdfc6b75df"
+    },
+    {
+      "group": "EV-57-ROM13B20:1",
+      "bank": 33,
+      "sp": 57331,
+      "caller": 6340,
+      "text_bank": 4,
+      "cursor": 15188,
+      "sampled_unused_mask": "0x99e65c9a2321ff"
+    },
+    {
+      "group": "EV-57-ROM13B20:2",
+      "bank": 33,
+      "sp": 57331,
+      "caller": 6340,
+      "text_bank": 4,
+      "cursor": 15204,
+      "sampled_unused_mask": "0xb9bf7e96fbbaff"
+    },
+    {
+      "group": "EV-57-ROM13BA7:1",
+      "bank": 33,
+      "sp": 57331,
+      "caller": 6340,
+      "text_bank": 4,
+      "cursor": 15286,
+      "sampled_unused_mask": "0xbbfffdcefbdfff"
+    },
+    {
+      "group": "EV-57-ROM133D6:0",
+      "bank": 34,
+      "sp": 57323,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 13271,
+      "sampled_unused_mask": "0xffffffffffffff"
+    },
+    {
+      "group": "EV-57-ROM133EE:0",
+      "bank": 34,
+      "sp": 57323,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 13295,
+      "sampled_unused_mask": "0xffffffffffffff"
+    },
+    {
+      "group": "EV-57-ROM1340F:0",
+      "bank": 34,
+      "sp": 57323,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 13327,
+      "sampled_unused_mask": "0xffffffffffffff"
+    },
+    {
+      "group": "EV-57-ROM1342C:0",
+      "bank": 34,
+      "sp": 57323,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 13354,
+      "sampled_unused_mask": "0xffffffffffffff"
+    },
+    {
+      "group": "EV-57-ROM13457:0",
+      "bank": 34,
+      "sp": 57323,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 13397,
+      "sampled_unused_mask": "0xffffffffffffff"
+    },
+    {
+      "group": "EV-57-ROM1348B:0",
+      "bank": 34,
+      "sp": 57323,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 13449,
+      "sampled_unused_mask": "0xffffffffffffff"
+    },
+    {
+      "group": "EV-57-ROM13556:0",
+      "bank": 34,
+      "sp": 57323,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 13655,
+      "sampled_unused_mask": "0xffffffffffffff"
+    },
+    {
+      "group": "EV-57-ROM13589:0",
+      "bank": 34,
+      "sp": 57323,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 13705,
+      "sampled_unused_mask": "0xffffffffffffff"
+    },
+    {
+      "group": "EV-57-ROM135EA:0",
+      "bank": 34,
+      "sp": 57323,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 13802,
+      "sampled_unused_mask": "0xfd7f7ede6b1adf"
+    },
+    {
+      "group": "EV-57-ROM13628:0",
+      "bank": 34,
+      "sp": 57323,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 13865,
+      "sampled_unused_mask": "0xffffffffffffff"
+    },
+    {
+      "group": "EV-57-ROM13699:0",
+      "bank": 34,
+      "sp": 57323,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 13977,
+      "sampled_unused_mask": "0xccafeddae280ff"
+    },
+    {
+      "group": "EV-57-ROM136BA:0",
+      "bank": 34,
+      "sp": 57323,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 14010,
+      "sampled_unused_mask": "0xffffffffffffff"
+    },
+    {
+      "group": "EV-57-ROM136EF:0",
+      "bank": 34,
+      "sp": 57323,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 14064,
+      "sampled_unused_mask": "0xffffffffffffff"
+    },
+    {
+      "group": "EV-57-ROM13A57:0",
+      "bank": 34,
+      "sp": 57323,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 14933,
+      "sampled_unused_mask": "0xb9f77c9afbb8ff"
+    },
+    {
+      "group": "EV-57-ROM13A8D:0",
+      "bank": 34,
+      "sp": 57323,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 14987,
+      "sampled_unused_mask": "0xf97f6efeeb335f"
+    },
+    {
+      "group": "EV-57-ROM13ABB:0",
+      "bank": 34,
+      "sp": 57323,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 15031,
+      "sampled_unused_mask": "0xdb377fd6faa3ff"
+    },
+    {
+      "group": "EV-57-ROM13AEE:0",
+      "bank": 34,
+      "sp": 57323,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 15086,
+      "sampled_unused_mask": "0xbb7ffbfef75cdf"
+    },
+    {
+      "group": "EV-57-ROM13B11:0",
+      "bank": 34,
+      "sp": 57323,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 15119,
+      "sampled_unused_mask": "0xfbfffffeffffff"
+    },
+    {
+      "group": "EV-57-ROM13B20:0",
+      "bank": 34,
+      "sp": 57323,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 15134,
+      "sampled_unused_mask": "0xfbfffffeffffff"
+    },
+    {
+      "group": "EV-57-ROM13B96:0",
+      "bank": 34,
+      "sp": 57323,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 15254,
+      "sampled_unused_mask": "0x3b7ffbfef75cdf"
+    },
+    {
+      "group": "EV-57-ROM13BA7:0",
+      "bank": 34,
+      "sp": 57323,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 15272,
+      "sampled_unused_mask": "0xfbfffffeffffff"
+    },
+    {
+      "group": "EV-57-0E44:0",
+      "bank": 34,
+      "sp": 57323,
+      "caller": 31428,
+      "text_bank": 12,
+      "cursor": 3653,
+      "sampled_unused_mask": "0xfbfffffeffffff"
+    },
+    {
+      "group": "EV-57-0E6B:0",
+      "bank": 34,
+      "sp": 57323,
+      "caller": 31428,
+      "text_bank": 12,
+      "cursor": 3692,
+      "sampled_unused_mask": "0xffffffffffffff"
+    },
+    {
+      "group": "EV-57-ROM13395:0",
+      "bank": 34,
+      "sp": 57325,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 13204,
+      "sampled_unused_mask": "0xffffffffffffff"
+    },
+    {
+      "group": "EV-57-ROM1353E:0",
+      "bank": 34,
+      "sp": 57325,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 13627,
+      "sampled_unused_mask": "0xffffffffffffff"
+    },
+    {
+      "group": "EV-57-ROM135D7:0",
+      "bank": 34,
+      "sp": 57325,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 13782,
+      "sampled_unused_mask": "0xffffffffffffff"
+    },
+    {
+      "group": "EV-57-ROM13671:0",
+      "bank": 34,
+      "sp": 57325,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 13934,
+      "sampled_unused_mask": "0xffffffffffffff"
+    },
+    {
+      "group": "EV-57-ROM13A7B:0",
+      "bank": 34,
+      "sp": 57325,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 14968,
+      "sampled_unused_mask": "0xfbfffffeffffff"
+    },
+    {
+      "group": "EV-57-ROM13AA3:0",
+      "bank": 34,
+      "sp": 57325,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 15008,
+      "sampled_unused_mask": "0xfbfffffeffffff"
+    },
+    {
+      "group": "EV-57-ROM13ADF:0",
+      "bank": 34,
+      "sp": 57325,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 15066,
+      "sampled_unused_mask": "0xfbfffffeffffff"
+    },
+    {
+      "group": "EV-57-ROM13B87:0",
+      "bank": 34,
+      "sp": 57325,
+      "caller": 31428,
+      "text_bank": 4,
+      "cursor": 15236,
+      "sampled_unused_mask": "0xfbfffffeffffff"
+    }
+  ]
+}

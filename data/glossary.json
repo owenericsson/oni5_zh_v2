@@ -1,0 +1,20 @@
+{
+  "revision": 1,
+  "locale": "zh-Hans",
+  "scope": "M05-01",
+  "frozen_on": "2026-12-24",
+  "terms": [
+    {"id":"person.hero", "zh":"琥金丸", "use":"主角显示名，仅由身份引用展开", "source":"prototype:names.hero"},
+    {"id":"person.short_speaker", "zh":"伽罗", "use":"与短句署名同一角色，不按读音猜人名", "source":"prototype:lines.Short.0"},
+    {"id":"place.crescent", "zh":"月牙山", "use":"与短句所指同一座山，不泛指山地", "source":"prototype:lines.Short.1"},
+    {"id":"address.aunt", "zh":"婶婶", "use":"沿用伽罗在该句的称呼，其他说话人重新核对关系", "source":"prototype:lines.Short.1"},
+    {"id":"lore.offering", "zh":"活祭", "use":"序章献祭语境，不泛指祭品", "source":"prototype:lines.Scroll.3"},
+    {"id":"lore.revival", "zh":"复生", "use":"序章说话者要求复生，不套用于战斗指令", "source":"prototype:lines.Scroll.4"},
+    {"id":"choice.yes", "zh":"是", "use":"客栈肯定选项，保留分支极性", "source":"prototype:lines.Choice.0"},
+    {"id":"choice.no", "zh":"否", "use":"客栈否定选项，不能与取消合并", "source":"prototype:lines.Choice.1"},
+    {"id":"world.oni", "zh":"隐忍", "use":"项目标题所指的专名，非所有鬼怪的统称", "source":"CLAUDE.md:最终目标与交付合同"},
+    {"id":"title.successor", "zh":"继承者", "use":"标题称谓，不自动代替弟子或后人", "source":"CLAUDE.md:最终目标与交付合同"}
+  ],
+  "hero": {"term":"person.hero", "display":"fixed", "save":"preserve", "sample":"{hero}", "token":{"name":"hero"}},
+  "reserved_only": ["character", "number", "item"]
+}

@@ -37,9 +37,24 @@ def db(data):
     return 'db '+','.join(str(b) for b in data)
 
 
-def prepare(work):
+def planes(data):
+    if len(data)%16 or data[::2]!=data[1::2]:
+        raise ValueError('not paired monochrome planes')
+    return data[::2]
+
+
+def prepare(work, compact=False):
     glyphs, original = font(), original_font()
     out = []
+    def restore(step):
+        if compact:
+            return bytes((a>>4)&255 for a in step.restore)+b'\0'
+        return batch((a,original[a-0x8800:a-0x87f0]) for a in step.restore)
+
+    def transfer(loads):
+        if compact:
+            return batch((a,planes(t)) for a,t in loads)
+        return batch(loads)
     for key,rows in LINES.items():
         tiles = [compose(glyphs[c] for c in s) for s in rows]
         stage = Stage(key,sum(tiles,()),1,2,0)
@@ -52,10 +67,10 @@ def prepare(work):
         if key=='Choice':
             if [len(t) for t in tiles]!=[4,4] or len(step.loads)!=8:
                 raise ValueError('expected two single-cell options')
-            out += ['ChoiceTiles:',db(batch(step.loads)), 'ChoiceMaps:']
+            out += ['ChoiceTiles:',db(transfer(step.loads)), 'ChoiceMaps:']
             for i in range(0,8,2):
                 out.append(db(bytes(a>>4&255 for a in step.refs[i:i+2])+b'\xcd'))
-            out += ['ChoiceOriginal:',db(batch((a,original[a-0x8800:a-0x87f0]) for a in step.restore))]
+            out += ['ChoiceOriginal:',db(restore(step))]
             continue
         pending = dict(step.loads)
         payload = []
@@ -72,7 +87,7 @@ def prepare(work):
                     raise ValueError('scroll row exceeds transfer budget')
                 label = f'ScrollRow{y}'
                 out.append('dw '+label)
-                payload += [label+':', db(batch(loads)), label+'Map:']
+                payload += [label+':', db(transfer(loads)), label+'Map:']
                 for j in (0,width):
                     payload.append(db(bytes(a>>4&255 for a in refs[j:j+width]).ljust(18,b'\xcd')))
                 pos += len(line)
@@ -85,7 +100,10 @@ def prepare(work):
                 label = f'{key}Load{y}_{x}'
                 refs = [step.refs[pos+i+j] for i in range(x,min(x+3,width)) for j in (0,width)]
                 loads = [(a,pending.pop(a)) for a in refs if a in pending]
-                payload += [label+':',db(batch(loads))]
+                if compact and key=='Hero':
+                    label = '0'  # HeroAll is preloaded; .hero skips the pointer.
+                else:
+                    payload += [label+':',db(batch(loads))]
                 out += ['dw '+label,db(bytes((a>>4)&255 for a in refs).ljust(6,b'\0'))]
             out.append(f'ds {48-8*((width+2)//3)},0')
             pos += len(line)
@@ -95,11 +113,13 @@ def prepare(work):
         if key=='Hero':
             if len(step.loads)>24 or [len(t) for t in tiles]!=[10,12]:
                 raise ValueError('Hero: transfer or reveal timing exceeded')
-            out += ['HeroAll:',db(batch(step.loads))]
+            out += ['HeroAll:',db(transfer(step.loads))]
         chunk = (len(step.restore)+2)//3
         if not 1<=chunk<=16 or chunk*2>=len(step.restore):
             raise ValueError(f'{key}: unsafe three-frame restore')
         out.append(f'DEF {key}Chunk EQU {chunk}')
         out.append(key+'Original:')
-        out.append(db(batch((a,original[a-0x8800:a-0x87f0]) for a in step.restore)))
+        out.append(db(restore(step)))
+    if compact:
+        out += ['BasePlanes:',db(planes(original[:16*len(candidate_slots())]))]
     (work/'resources.inc').write_text('\n'.join(out)+'\n')

@@ -1,0 +1,2 @@
+DEF FORWARD EQU 1
+INCLUDE "combined.asm"

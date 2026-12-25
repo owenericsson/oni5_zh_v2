@@ -1,0 +1,2 @@
+DEF WAIT_KEYS EQU 1
+INCLUDE "dual.asm"

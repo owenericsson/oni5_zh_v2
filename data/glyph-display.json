@@ -1,0 +1,9 @@
+{
+  "source_sha256": "870f83f781c103925f206f35b71cdda6a0493e5b4c70d70b49cade145c35f127",
+  "scope": "M04R-06 ordinary-batch fixed routes only, SameBoy 1.0.2 DMG/SGB",
+  "upper_groups": [2,3,4,5,6,7,14,15,16,17,18,19,20,21,36,37],
+  "lower_groups": [1,8,9,10,11,12,13,22,23,24,25,26,27,28,29,30,31,32,33,34,35,38,39,40,41,42],
+  "map_return": "0x1bd5",
+  "map_sync": {"pc":"0x0c77", "original":"f0905f", "ly":35, "observed_first_write_ly":36},
+  "evidence": "local/m04/witness-5mpg62xj + witness-1pqufc8q; group 25 can start over a nonwhite preceding frame"
+}

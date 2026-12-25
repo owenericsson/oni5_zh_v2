@@ -1,0 +1,2 @@
+DEF COMPACT EQU 1
+INCLUDE "sample.asm"

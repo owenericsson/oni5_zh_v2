@@ -1,0 +1,259 @@
+{
+  "rom_sha256": "870f83f781c103925f206f35b71cdda6a0493e5b4c70d70b49cade145c35f127",
+  "batch_sha256": "dc75b7507d8065165accdbb870b12c697ba85b4494d6f3f7312d3a13ab94f3b0",
+  "scope": "compact-control / east,west,auto / dmg,sgb / observed box keys only",
+  "keys": [
+    {
+      "group": "EV-57-ROM13395:1",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 13258
+    },
+    {
+      "group": "EV-57-ROM133D6:0",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 13272
+    },
+    {
+      "group": "EV-57-ROM1340F:0",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 13329
+    },
+    {
+      "group": "EV-57-ROM1342C:0",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 13358
+    },
+    {
+      "group": "EV-57-ROM13457:0",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 13401
+    },
+    {
+      "group": "EV-57-ROM13457:1",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 13423
+    },
+    {
+      "group": "EV-57-ROM1348B:0",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 13453
+    },
+    {
+      "group": "EV-57-ROM1348B:1",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 13484
+    },
+    {
+      "group": "EV-57-ROM1348B:2",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 13519
+    },
+    {
+      "group": "EV-57-ROM1348B:3",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 13564
+    },
+    {
+      "group": "EV-57-ROM1353E:1",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 13637
+    },
+    {
+      "group": "EV-57-ROM13556:0",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 13656
+    },
+    {
+      "group": "EV-57-ROM13589:0",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 13707
+    },
+    {
+      "group": "EV-57-ROM135EA:0",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 13804
+    },
+    {
+      "group": "EV-57-ROM135EA:1",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 13814
+    },
+    {
+      "group": "EV-57-ROM13628:0",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 13866
+    },
+    {
+      "group": "EV-57-ROM13699:0",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 13979
+    },
+    {
+      "group": "EV-57-ROM136BA:0",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 14012
+    },
+    {
+      "group": "EV-57-ROM136BA:1",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 14033
+    },
+    {
+      "group": "EV-57-ROM136EF:0",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 14065
+    },
+    {
+      "group": "EV-57-ROM13A57:0",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 14937
+    },
+    {
+      "group": "EV-57-ROM13A8D:0",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 14991
+    },
+    {
+      "group": "EV-57-ROM13ABB:0",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 15037
+    },
+    {
+      "group": "EV-57-ROM13AEE:0",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 15088
+    },
+    {
+      "group": "EV-57-ROM13B11:0",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 15123
+    },
+    {
+      "group": "EV-57-ROM13B20:0",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 15138
+    },
+    {
+      "group": "EV-57-ROM13B20:1",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 15189
+    },
+    {
+      "group": "EV-57-ROM13B20:2",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 15205
+    },
+    {
+      "group": "EV-57-ROM13B96:0",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 15256
+    },
+    {
+      "group": "EV-57-ROM13BA7:0",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 15273
+    },
+    {
+      "group": "EV-57-ROM13BA7:1",
+      "kind": "clear",
+      "bank": 4,
+      "cursor": 15287
+    },
+    {
+      "group": "EV-57-ROM13395:0",
+      "kind": "early",
+      "bank": 4,
+      "cursor": 13204
+    },
+    {
+      "group": "EV-57-ROM1353E:0",
+      "kind": "early",
+      "bank": 4,
+      "cursor": 13627
+    },
+    {
+      "group": "EV-57-ROM135D7:0",
+      "kind": "early",
+      "bank": 4,
+      "cursor": 13782
+    },
+    {
+      "group": "EV-57-ROM13671:0",
+      "kind": "early",
+      "bank": 4,
+      "cursor": 13934
+    },
+    {
+      "group": "EV-57-ROM13A7B:0",
+      "kind": "early",
+      "bank": 4,
+      "cursor": 14968
+    },
+    {
+      "group": "EV-57-ROM13AA3:0",
+      "kind": "early",
+      "bank": 4,
+      "cursor": 15008
+    },
+    {
+      "group": "EV-57-ROM13ADF:0",
+      "kind": "early",
+      "bank": 4,
+      "cursor": 15066
+    },
+    {
+      "group": "EV-57-ROM13B87:0",
+      "kind": "early",
+      "bank": 4,
+      "cursor": 15236
+    },
+    {
+      "group": "EV-57-ROM133EE:0",
+      "kind": "open",
+      "bank": 4,
+      "cursor": 13295
+    },
+    {
+      "group": "EV-57-0E44:0",
+      "kind": "open",
+      "bank": 12,
+      "cursor": 3653
+    },
+    {
+      "group": "EV-57-0E6B:0",
+      "kind": "open",
+      "bank": 12,
+      "cursor": 3692
+    }
+  ]
+}

@@ -17,10 +17,11 @@ def build_runner():
     return compile_runner(dest,archive,cfg['sameboy'],prototype=True), boots,rom
 
 
-def record(runner, model, boot, rom, key, limit=33620):
+def record(runner, model, boot, rom, key, limit=33620, idle_tail=0):
     case = json.loads((ROOT/'tests/route.json').read_bytes())
     stream, marks = inputs(case['new'],case['wait_before'].get(model,{}))
     stream = stream[:2*limit]
+    stream += bytes(2*idle_tail)
     path = runner.parent/(key+'-'+model)
     path.mkdir()
     env = dict(os.environ)

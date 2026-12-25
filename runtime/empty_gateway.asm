@@ -1,0 +1,2 @@
+DEF EMPTY_GATEWAY EQU 1
+INCLUDE "direct.asm"

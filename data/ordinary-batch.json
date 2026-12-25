@@ -1,0 +1,829 @@
+{
+  "original": "870f83f781c103925f206f35b71cdda6a0493e5b4c70d70b49cade145c35f127",
+  "excluded": [
+    78604,
+    200423,
+    199945,
+    209570,
+    216705
+  ],
+  "routes": {
+    "east": {
+      "stop": "village",
+      "dmg": "RRRU_240/A_180/U_240/A_180",
+      "sgb": "RRRU_240/A_180/U_240/A_180"
+    },
+    "west": {
+      "stop": "village",
+      "dmg": "LLLLLU_240/A_180/U_240/A_180",
+      "sgb": "LLLLLU_240/A_180/U_240/A_180"
+    },
+    "auto": {
+      "stop": "name",
+      "dmg": "AA_300 _1200 _2500 _3000 A*74 _2000",
+      "sgb": "AA_300 _1200 _2500 _3000 A*75 _2000",
+      "frames": {
+        "dmg": [
+          11628,
+          11794,
+          12061
+        ],
+        "sgb": [
+          11668,
+          11835,
+          12102
+        ]
+      }
+    }
+  },
+  "records": [
+    {
+      "record": "EV-57-ROM13395",
+      "offset": 78741,
+      "bank": 4,
+      "cpu": 29589,
+      "next": 78804,
+      "sha256": "e5e75253bf73e916bf5e2eaf15b27a87ad54f1df32187b6bce59ec6d2bf77296",
+      "controls": [
+        125,
+        125,
+        125,
+        126,
+        124,
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM13395-story",
+          "region": "opening",
+          "branch": "story",
+          "route": "east",
+          "dmg": 3359,
+          "sgb": 3378
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM133D6",
+      "offset": 78806,
+      "bank": 4,
+      "cpu": 29654,
+      "next": 78825,
+      "sha256": "5fd500865cafb4c34e9721ffcc78e0a0c8daf0d85752268ed8a2794b367bc599",
+      "controls": [
+        124,
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM133D6-story",
+          "region": "opening",
+          "branch": "story",
+          "route": "east",
+          "dmg": 8868,
+          "sgb": 8868
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM133EE",
+      "offset": 78830,
+      "bank": 4,
+      "cpu": 29678,
+      "next": 78857,
+      "sha256": "fd03ead46b559abef988798534dc086cee1218e6f381b236d3c5b1d60e431e87",
+      "controls": [
+        125,
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM133EE-story",
+          "region": "opening",
+          "branch": "story",
+          "route": "east",
+          "dmg": 9027,
+          "sgb": 9029
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM1340F",
+      "offset": 78863,
+      "bank": 4,
+      "cpu": 29711,
+      "next": 78871,
+      "sha256": "492385d513cbc360cd6cfde67b41721570a656924cba5afeab14eda5a3b396e7",
+      "controls": [
+        124,
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM1340F-story",
+          "region": "opening",
+          "branch": "story",
+          "route": "east",
+          "dmg": 9131,
+          "sgb": 9131
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM1342C",
+      "offset": 78892,
+      "bank": 4,
+      "cpu": 29740,
+      "next": 78931,
+      "sha256": "f71cc7e739314d523b29f7eb37801992fabfd83aaf7d8ab6185c1746ffda43e1",
+      "controls": [
+        124,
+        125,
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM1342C-story",
+          "region": "opening",
+          "branch": "story",
+          "route": "east",
+          "dmg": 9259,
+          "sgb": 9259
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM13457",
+      "offset": 78935,
+      "bank": 4,
+      "cpu": 29783,
+      "next": 78972,
+      "sha256": "3c5128f402eb1f8002f6d8cea0346265dace05f8ad5a27e3b563b541cb0e28d1",
+      "controls": [
+        124,
+        125,
+        126,
+        124,
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM13457-story",
+          "region": "opening",
+          "branch": "story",
+          "route": "east",
+          "dmg": 9318,
+          "sgb": 9318
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM1348B",
+      "offset": 78987,
+      "bank": 4,
+      "cpu": 29835,
+      "next": 79127,
+      "sha256": "9e3b2fafa674fc0e0db180bfb236529bac61ddbb9ce6e436f0c247e1f866f719",
+      "controls": [
+        124,
+        125,
+        125,
+        126,
+        124,
+        128,
+        125,
+        125,
+        126,
+        124,
+        125,
+        125,
+        125,
+        126,
+        124,
+        128,
+        125,
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM1348B-story",
+          "region": "opening",
+          "branch": "story",
+          "route": "east",
+          "dmg": 9555,
+          "sgb": 9556
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM1353E",
+      "offset": 79166,
+      "bank": 4,
+      "cpu": 30014,
+      "next": 79187,
+      "sha256": "4d00fe0ab9f952f751a8cb646dcd06aebd5680f4d47ff88f3e1fbecc8a992083",
+      "controls": [
+        128,
+        125,
+        126,
+        124,
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM1353E-story",
+          "region": "opening",
+          "branch": "story",
+          "route": "east",
+          "dmg": 10066,
+          "sgb": 10068
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM13556",
+      "offset": 79190,
+      "bank": 4,
+      "cpu": 30038,
+      "next": 79224,
+      "sha256": "e46f9a78e7e2c09e3d67d7cbb961cb38dd17064354196927ad89e660862fa336",
+      "controls": [
+        124,
+        128,
+        125,
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM13556-story",
+          "region": "opening",
+          "branch": "story",
+          "route": "east",
+          "dmg": 10278,
+          "sgb": 10319
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM13589",
+      "offset": 79241,
+      "bank": 4,
+      "cpu": 30089,
+      "next": 79276,
+      "sha256": "b969991944c375554d81a939686807003a2cfa4ea020ea33c31f5e9b09164949",
+      "controls": [
+        124,
+        125,
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM13589-story",
+          "region": "opening",
+          "branch": "story",
+          "route": "east",
+          "dmg": 10454,
+          "sgb": 10495
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM135D7",
+      "offset": 79319,
+      "bank": 4,
+      "cpu": 30167,
+      "next": 79336,
+      "sha256": "a8a1c3c0267a9e76511af76c9deb74572e860318308ea3ddbaa269af01f6e26d",
+      "controls": [
+        125,
+        128,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM135D7-story",
+          "region": "opening",
+          "branch": "story",
+          "route": "east",
+          "dmg": 10688,
+          "sgb": 10729
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM135EA",
+      "offset": 79338,
+      "bank": 4,
+      "cpu": 30186,
+      "next": 79398,
+      "sha256": "aee924379be829614e3b52e9aba05dfd8909f6a980ed15f0732a22c72dcf0acf",
+      "controls": [
+        124,
+        128,
+        125,
+        126,
+        124,
+        125,
+        125,
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM135EA-story",
+          "region": "opening",
+          "branch": "story",
+          "route": "east",
+          "dmg": 10753,
+          "sgb": 10793
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM13628",
+      "offset": 79400,
+      "bank": 4,
+      "cpu": 30248,
+      "next": 79421,
+      "sha256": "2f224c8b8c7a9cadc64fcddbcc1b4a6921dea4b5c1df00d91de5c7469c8f54da",
+      "controls": [
+        124,
+        128,
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM13628-story",
+          "region": "opening",
+          "branch": "story",
+          "route": "east",
+          "dmg": 10988,
+          "sgb": 11028
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM13671",
+      "offset": 79473,
+      "bank": 4,
+      "cpu": 30321,
+      "next": 79511,
+      "sha256": "391b8376f96a85a97f5bb8bca8eafc44226b32c0fbb636ff7ede2be1e214005a",
+      "controls": [
+        125,
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM13671-story",
+          "region": "opening",
+          "branch": "story",
+          "route": "east",
+          "dmg": 11334,
+          "sgb": 11378
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM13699",
+      "offset": 79513,
+      "bank": 4,
+      "cpu": 30361,
+      "next": 79544,
+      "sha256": "05d74515fe840176d3001b414b86eb49b38f5f83a37cab9786eafb18bbc294a3",
+      "controls": [
+        124,
+        128,
+        125,
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM13699-story",
+          "region": "opening",
+          "branch": "story",
+          "route": "east",
+          "dmg": 11393,
+          "sgb": 11433
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM136BA",
+      "offset": 79546,
+      "bank": 4,
+      "cpu": 30394,
+      "next": 79595,
+      "sha256": "87dfd77dc1c5127ba2c19c799b8303d8384668df6fcde7a4e7bb921d4bf82429",
+      "controls": [
+        124,
+        125,
+        126,
+        124,
+        128,
+        125,
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM136BA-story",
+          "region": "opening",
+          "branch": "story",
+          "route": "east",
+          "dmg": 11478,
+          "sgb": 11518
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM136EF",
+      "offset": 79599,
+      "bank": 4,
+      "cpu": 30447,
+      "next": 79616,
+      "sha256": "ee16cedc357a860868078eb4d6030b86dc719acca507ae282d67ba38bfda7d85",
+      "controls": [
+        124,
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM136EF-story",
+          "region": "opening",
+          "branch": "story",
+          "route": "east",
+          "dmg": 11628,
+          "sgb": 11668
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM13A57",
+      "offset": 80471,
+      "bank": 4,
+      "cpu": 31319,
+      "next": 80482,
+      "sha256": "4e6ddf2d051687a1ad75150ecad1556a090b9f6f4148619e80ce953673011705",
+      "controls": [
+        124,
+        125,
+        128,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM13A57-village",
+          "region": "opening",
+          "branch": "village",
+          "route": "east",
+          "dmg": 13313,
+          "sgb": 13353
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM13A7B",
+      "offset": 80507,
+      "bank": 4,
+      "cpu": 31355,
+      "next": 80521,
+      "sha256": "804fa415756a79c8644c95250b6a155babd58380dcae7e5d75dc884c9aeb218f",
+      "controls": [
+        125,
+        128,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM13A7B-village",
+          "region": "opening",
+          "branch": "village",
+          "route": "east",
+          "dmg": 13462,
+          "sgb": 13502
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM13A8D",
+      "offset": 80525,
+      "bank": 4,
+      "cpu": 31373,
+      "next": 80534,
+      "sha256": "6fe2f00ec80cec6afad48745361a1ebcc2eb379898407825f0d2238cce1fb1da",
+      "controls": [
+        124,
+        128,
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM13A8D-village",
+          "region": "opening",
+          "branch": "village",
+          "route": "east",
+          "dmg": 13513,
+          "sgb": 13553
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM13AA3",
+      "offset": 80547,
+      "bank": 4,
+      "cpu": 31395,
+      "next": 80565,
+      "sha256": "a0ddc3267441590543f487ce9bea64d6712ded9b3e758d95c7c7a4250009a605",
+      "controls": [
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM13AA3-village",
+          "region": "opening",
+          "branch": "village",
+          "route": "east",
+          "dmg": 13694,
+          "sgb": 13736
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM13ABB",
+      "offset": 80571,
+      "bank": 4,
+      "cpu": 31419,
+      "next": 80584,
+      "sha256": "64370488264ddc0a125be95520b8a513b4746a965c005ed5ee07de23e06f312a",
+      "controls": [
+        124,
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM13ABB-village",
+          "region": "opening",
+          "branch": "village",
+          "route": "east",
+          "dmg": 13758,
+          "sgb": 13798
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM13ADF",
+      "offset": 80607,
+      "bank": 4,
+      "cpu": 31455,
+      "next": 80620,
+      "sha256": "72e4cadbc1bf44409b4a0e8886782c5609ad0bcd28a04ad0b090f7c967792bb2",
+      "controls": [
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM13ADF-village",
+          "region": "opening",
+          "branch": "village",
+          "route": "east",
+          "dmg": 13931,
+          "sgb": 13971
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM13AEE",
+      "offset": 80622,
+      "bank": 4,
+      "cpu": 31470,
+      "next": 80653,
+      "sha256": "ee10eb2900b61bf0471d522428fc49243aaf61874a304aa94b20802b113c3f72",
+      "controls": [
+        124,
+        125,
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM13AEE-village",
+          "region": "opening",
+          "branch": "village",
+          "route": "east",
+          "dmg": 13993,
+          "sgb": 14033
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM13B11",
+      "offset": 80657,
+      "bank": 4,
+      "cpu": 31505,
+      "next": 80668,
+      "sha256": "7a3a8f7c908b223577443e14d7942cfb3b1bf6c8413824f0f85616c21a520d9a",
+      "controls": [
+        124,
+        128,
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM13B11-village",
+          "region": "opening",
+          "branch": "village",
+          "route": "east",
+          "dmg": 14079,
+          "sgb": 14119
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM13B20",
+      "offset": 80672,
+      "bank": 4,
+      "cpu": 31520,
+      "next": 80756,
+      "sha256": "07e2c403f149661dd080c35b2fcb9f75dd8fe11851804469f4a7d97ce033589c",
+      "controls": [
+        124,
+        125,
+        128,
+        125,
+        125,
+        126,
+        124,
+        128,
+        125,
+        126,
+        124,
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM13B20-village",
+          "region": "opening",
+          "branch": "village",
+          "route": "east",
+          "dmg": 14158,
+          "sgb": 14198
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM13B87",
+      "offset": 80775,
+      "bank": 4,
+      "cpu": 31623,
+      "next": 80788,
+      "sha256": "396043a7b473cefc054499a2776a650ec8e6ea7d159c6664e61d18ca6f400be5",
+      "controls": [
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM13B87-village",
+          "region": "opening",
+          "branch": "village",
+          "route": "east",
+          "dmg": 14513,
+          "sgb": 14553
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM13B96",
+      "offset": 80790,
+      "bank": 4,
+      "cpu": 31638,
+      "next": 80804,
+      "sha256": "2574c32e9cd6e7cbaa77e9800feb504fc472c3d6b6456d57b7c8dea4af9fa3cb",
+      "controls": [
+        124,
+        128,
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM13B96-village",
+          "region": "opening",
+          "branch": "village",
+          "route": "east",
+          "dmg": 14594,
+          "sgb": 14633
+        }
+      ]
+    },
+    {
+      "record": "EV-57-ROM13BA7",
+      "offset": 80807,
+      "bank": 4,
+      "cpu": 31655,
+      "next": 80838,
+      "sha256": "b90e2a6517975b167d0efbcbaf2f6e08f0795998bb8ec5f6c5fb5be8e494ca0a",
+      "controls": [
+        124,
+        125,
+        126,
+        124,
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-ROM13BA7-village",
+          "region": "opening",
+          "branch": "village",
+          "route": "east",
+          "dmg": 14683,
+          "sgb": 14723
+        }
+      ]
+    },
+    {
+      "record": "EV-57-0E44",
+      "offset": 200260,
+      "bank": 12,
+      "cpu": 20036,
+      "next": 200292,
+      "sha256": "86e44ad23543ae2130e627683fb0ca38c11797bb31e1407d395eedae5c00c9a8",
+      "controls": [
+        125,
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-0E44-talk",
+          "region": "M03",
+          "branch": "M03-E06-talk",
+          "route": "east",
+          "dmg": 15523,
+          "sgb": 15523
+        },
+        {
+          "id": "C-EV-57-0E44-again",
+          "region": "M03",
+          "branch": "M03-E06-again",
+          "route": "east",
+          "dmg": 16022,
+          "sgb": 16022
+        }
+      ]
+    },
+    {
+      "record": "EV-57-0E6B",
+      "offset": 200299,
+      "bank": 12,
+      "cpu": 20075,
+      "next": 200328,
+      "sha256": "b7b5bfa15e67aed084de3665873feb0dadde6f387b118883c98df3e5ee45e4d7",
+      "controls": [
+        125,
+        125,
+        127
+      ],
+      "contexts": [
+        {
+          "id": "C-EV-57-0E6B-talk",
+          "region": "M03",
+          "branch": "M03-E07-talk",
+          "route": "west",
+          "dmg": 15604,
+          "sgb": 15604
+        },
+        {
+          "id": "C-EV-57-0E6B-again",
+          "region": "M03",
+          "branch": "M03-E07-again",
+          "route": "west",
+          "dmg": 16102,
+          "sgb": 16102
+        }
+      ]
+    }
+  ]
+}

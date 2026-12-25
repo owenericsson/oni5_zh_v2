@@ -1,0 +1,2 @@
+DEF LOAD_PROBE EQU 1
+INCLUDE "keyed.asm"

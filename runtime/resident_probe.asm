@@ -1,0 +1,2 @@
+DEF RESIDENT_PROBE EQU 1
+INCLUDE "release_probe.asm"

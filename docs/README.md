@@ -7,14 +7,19 @@
 | 要回答的问题 | 从哪里开始 |
 |---|---|
 | 如何验证原位中文短句保留换行和下一事件？ | [等长编译与静态后继](guides/inline-dialogue.md) |
-| 姓名、宏和超长译文如何保留等待并返回原分支？ | [展开检查、重定位与拒绝验证](guides/dialogue-program.md) |
-| 滚动、姓名、选择和商店何时仍占用图案？ | [逐帧生命周期](reverse/tile-lifetime.md) · [ADR-002](decisions/ADR-002-tile-lifetime.md) · [双机摘要](../data/tile-lifetime.json) |
+| 姓名、宏和超长译文如何保留等待并返回原分支？ | [展开检查、重定位与拒绝验证](guides/dialogue-program.md) · [原批 GB 语义实测](guides/dialogue-program.md#原批-gb-语义复验07) |
+| 滚动、姓名、选择和商店何时仍占用图案？ | [逐帧生命周期](reverse/tile-lifetime.md) · [有界等待与读回](reverse/tile-lifetime.md#有界等待的起点) · [原版对齐、释放、输入与 OBJ 污染检查](reverse/tile-lifetime.md#释放入口骨架05d-3a) · [05D 证据复核](../reports/coverage/v0.5.0/05d-handoff.md) · [ADR-002](decisions/ADR-002-tile-lifetime.md) · [双机摘要](../data/tile-lifetime.json) |
 | 如何预排字形、拒绝不安全替换、复验选择两支？ | [资源计划](guides/tile-plan.md) · [客栈分支](guides/choice-route.md) · [样机设计](decisions/ADR-003-prototype.md) |
 | 如何单独定位客栈光标、调色板和退出差异？ | [四路失败对照](decisions/ADR-003-prototype.md#四路失败对照) · [客栈整合回归](decisions/ADR-003-prototype.md#客栈整合回归) |
 | 如何重建并逐路核对客栈选择及后继？ | [客栈四路复验](decisions/ADR-003-prototype.md#客栈四路复验) |
 | M04 哪些结论可供 M05 使用？ | [样机取舍与重新评估](decisions/ADR-003-prototype.md#样机取舍与重新评估) · [v0.4.0 验收报告](../reports/v0.4.0/acceptance.md) |
+| 普通对白如何按原生节拍查表、保留高位镜像？ | [GB 等待分派](decisions/ADR-004-event-stream.md#gb-等待分派验收) · [控制分段与节拍](guides/dialogue-program.md#普通对白的接入边界) |
+| 中文加载可等待多久，哪些行为不能变？ | [有界等待与独立显示节奏](decisions/ADR-005-dialogue-timing.md) |
 | 如何在不推迟返回的情况下预载、恢复并复验中文短句？ | [等待分段与连续像素检查](decisions/ADR-003-prototype.md#首谈与重谈验证) |
 | 如何区分主角语义名与原档姓名，避免事件返回即恢复？ | [姓名与下一页](decisions/ADR-003-prototype.md#主角语义名与下一页) |
+| 普通对白如何统一人名、称呼、语气和占位符？ | [首批术语](../data/glossary.json) · [译审基线](guides/translation.md) |
+| 怎样复查普通对白批次、两名新村民与自动推进？ | [批次与双机路线](../reports/coverage/v0.5.0/lock.md) · [输入锁](../data/ordinary-batch.json) |
+| 哪些普通对白无法仅改数据接入？ | [编译边界](guides/dialogue-program.md#普通对白的接入边界) · [首批反例与复核](../reports/coverage/v0.5.0/preflight.md) |
 | 如何分机复验滚动首行、五行共存和恢复？ | [序章滚动分步复验](decisions/ADR-003-prototype.md#序章滚动分步复验) |
 | 如何生成 12×12 字形索引、排查缺字并反解预览？ | [字形编译与复验](guides/glyph-index.md) |
 | 12×12 在原版对白框能放多少字，如何与 8×8 对照？ | [ADR-001（视觉选定 A）](decisions/ADR-001-font-layout.md) · [样张参数](../data/dialogue-study.json) |
@@ -62,3 +67,6 @@
 1. 设计或认知变了吗？更新对应主题；跨里程碑取舍另立 ADR，并同步工程约定。
 2. 两级索引能找到当前结论吗？被替代的旧文档能指向新结论吗？
 3. 在任务台账关联文档与证据；签收时核对实际实现、文档和测试结果是否一致。
+[M04R · v0.4.1 修订交付与复验（已签收）](../reports/v0.4.1/acceptance.md)
+
+[05E 原版阶段增量、地图轮询、跨组访问与双写实验](reverse/tile-lifetime.md#释放入口骨架05d-3a) · [06 逐字、滚动、固定短按、地图同步与反色退出验收](reverse/tile-lifetime.md#单组实绘06) · [08 分层、随机取样与客栈告别等待超限](reverse/tile-lifetime.md#实绘阶段边界08) · [两帧容忍与输入例外](decisions/ADR-006-wait-tolerance.md)
